@@ -1,0 +1,28 @@
+A C compiler is required to compile the parsers needed for nvim-treesitter.
+
+*Hint: this page was written by a Linux user.*
+
+So:
+- Please extend this article
+- Create a issue if you wish to download pre-compiled parsers
+- Help to support MSVC toolchain
+
+## Mingw toolchain
+
+Since this using the well tested compilers that we use on Linux/MacOS it should work fairly easy and without any surprises.
+
+- Install git
+- Install [MinGW toolchain](http://www.mingw.org/)
+    - Via [chocolatey](https://chocolatey.org/install): `choco install mingw` (in admin powershell)
+- Refresh your environment `refreshenv`
+- Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp` 
+
+## MSVC
+
+**Warning: cl.exe isn't supported at the moment! We need Windows users that can confirm that the issued compile commands are correct!**
+
+You can get the MSVC toolchain here: https://visualstudio.microsoft.com/de/downloads/ (Visual Studio Build Tools)
+
+Try out https://github.com/nvim-treesitter/nvim-treesitter/pull/347 (check the changes introduced by this PR first).
+Ensure that Neovim is launched in a environment where `cl.exe` is available (e.g. Visual Studio developer console).
+Then, you should be able to compile parsers with `:TSInstall c`. Please try out pure C parsers `:TSInstall c` and parsers with C++ scanners `:TSInstall cpp`.
