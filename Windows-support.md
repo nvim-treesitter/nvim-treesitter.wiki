@@ -10,7 +10,7 @@ A C compiler is required to compile the parsers needed for nvim-treesitter.
 
 Since this is using the well tested compilers that we use on Linux/MacOS it should work fairly easy and without any surprises.
 
-- Install git
+- Install [git](https://git-scm.com/downloads)
 - Install [MinGW toolchain](http://www.mingw.org/)
     - Via [chocolatey](https://chocolatey.org/install): `choco install mingw` (in admin powershell)
 - Start Neovim in a refreshed environment: `refreshenv`
