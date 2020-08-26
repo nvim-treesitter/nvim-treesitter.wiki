@@ -13,7 +13,7 @@ Since this is using the well tested compilers that we use on Linux/MacOS it shou
 - Install git
 - Install [MinGW toolchain](http://www.mingw.org/)
     - Via [chocolatey](https://chocolatey.org/install): `choco install mingw` (in admin powershell)
-- Refresh your environment `refreshenv`
+- Start Neovim in a refreshed environment: `refreshenv`
 - Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp` 
 
 ## MSVC
