@@ -8,7 +8,7 @@ A C compiler is required to compile the parsers needed for nvim-treesitter.
 
 ## Mingw toolchain
 
-Since this using the well tested compilers that we use on Linux/MacOS it should work fairly easy and without any surprises.
+Since this is using the well tested compilers that we use on Linux/MacOS it should work fairly easy and without any surprises.
 
 - Install git
 - Install [MinGW toolchain](http://www.mingw.org/)
