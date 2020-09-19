@@ -72,7 +72,7 @@ Follow this steps:
 
 1. Install LLVM(for clang support) Instrucions are above.
 
-2. Make `clang` the compiler to be used by nvim-treesitter
+2. Make `clang` the compiler to be used by nvim-treesitter. Put the following line somewhere in you lua config.
 ```lua
 require 'nvim-treesitter.install'.compilers = { "clang" }
 ```
