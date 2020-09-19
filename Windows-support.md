@@ -7,13 +7,6 @@ A C compiler is required to compile the parsers needed for nvim-treesitter.
 - Create a issue if you wish to be able download pre-compiled parsers with `:TSInstall`
 - Help to support MSVC toolchain
 
-## Pre-compiled parsers
-
-We're working to provide pre-compiled parser libraries soon. You can download parsers from our CI from this [PR](https://github.com/nvim-treesitter/nvim-treesitter/pull/417):
-
-https://github.com/nvim-treesitter/nvim-treesitter/suites/1185574404/artifacts/17388329
-
-The *.so files have to a directory `parser` in your runtime path (e.g. the `parser` directory of `nvim-treesitter`).
 
 ## Mingw toolchain
 
@@ -34,3 +27,12 @@ You can get the MSVC toolchain here: https://visualstudio.microsoft.com/de/downl
 Try out https://github.com/nvim-treesitter/nvim-treesitter/pull/347 (check the changes introduced by this PR first).
 Ensure that Neovim is launched in a environment where `cl.exe` is available (e.g. Visual Studio developer console).
 Then, you should be able to compile parsers with `:TSInstall c`. Please try out pure C parsers `:TSInstall c` and parsers with C++ scanners `:TSInstall cpp`.
+
+
+## Pre-compiled parsers
+
+We're working to provide pre-compiled parser libraries soon. You can download parsers from our CI from this [PR](https://github.com/nvim-treesitter/nvim-treesitter/pull/417):
+
+https://github.com/nvim-treesitter/nvim-treesitter/suites/1185574404/artifacts/17388329
+
+The *.so files have to a directory `parser` in your runtime path (e.g. the `parser` directory of `nvim-treesitter`).
