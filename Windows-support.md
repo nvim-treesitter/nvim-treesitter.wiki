@@ -7,6 +7,17 @@ A C compiler is required to compile the parsers needed for nvim-treesitter.
 - Create a issue if you wish to be able download pre-compiled parsers with `:TSInstall`
 - Help to support MSVC toolchain
 
+## Which C compiler will be used?
+
+nvim-treesitter will check whether the following executables are in `%PATH%` 
+```lua
+M.compilers = { vim.fn.getenv('CC'), "cc", "gcc", "clang" }
+```
+
+You can change the order in which the compiler is chosen. The following will use `clang` for compiliation and `gcc` if it doesn't exist.
+```lua
+require 'nvim-treesitter.install'.compilers = { "clang", "gcc" }
+```
 
 ## Mingw toolchain
 
@@ -61,10 +72,11 @@ Follow this steps:
 
 1. Install LLVM(for clang support) Instrucions are above.
 
-2. Remove other compilers from path(gcc/g++,MSVC).
+2. Make `clang` the compiler to be used by nvim-treesitter
+```lua
+require 'nvim-treesitter.install'.compilers = { "clang" }
+```
 
-3. Reinstall or remove parser folder from `nvim/plugged/nvim-treesitter`.
+3. Reinstall the parsers using `:TSUpdate`
 
 4. Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp` 
-
-Note: You can add back the removed compilers to path.
