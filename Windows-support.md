@@ -24,8 +24,8 @@ Since this is using the well tested compilers that we use on Linux/MacOS it shou
 - Install LLVM
      - Via [chocolatey](https://chocolatey.org/install): choco install llvm (in admin powershell)
 - Validate LLVM bin folder on PATH
-- Start Neovim in a refreshed environment: refreshenv
-- Install parsers in Neovim via :TSInstall c, :TSInstall cpp
+- Start Neovim in a refreshed environment: `refreshenv`
+- Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp`
 
 
 ## MSVC
