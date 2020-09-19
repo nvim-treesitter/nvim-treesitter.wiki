@@ -7,6 +7,12 @@ A C compiler is required to compile the parsers needed for nvim-treesitter.
 - Create a issue if you wish to be able download pre-compiled parsers with `:TSInstall`
 - Help to support MSVC toolchain
 
+## Pre-compiled parsers
+
+We're working to provide pre-compiled parser libraries soon. You can download parsers from our CI from this [PR](https://github.com/nvim-treesitter/nvim-treesitter/pull/417)
+
+https://github.com/nvim-treesitter/nvim-treesitter/suites/1185574404/artifacts/17388329
+
 ## Mingw toolchain
 
 Since this is using the well tested compilers that we use on Linux/MacOS it should work fairly easy and without any surprises.
