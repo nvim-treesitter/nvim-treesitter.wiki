@@ -4,6 +4,12 @@ Gallery of tree-sitter powered features in Neovim.
 
 Code at the left is using tree-sitter, and code at the right is using traditional regex-based highlighting.
 
+## Fennel
+
+![fennel example](https://user-images.githubusercontent.com/36493671/93671782-8da21d80-fac3-11ea-8136-5071c76d1a51.png)
+
+(_bottom right is using https://github.com/bakpakin/fennel.vim_)
+
 ## Java
 
 ![java example](https://user-images.githubusercontent.com/36493671/93671176-6137d280-fabe-11ea-8fe8-b81549a9076b.png)
