@@ -13,3 +13,4 @@ Plugins powered by nvim-treesitter:
 
 - [stsewd/sphinx.nvim](https://github.com/stsewd/sphinx.nvim):
   Extends RST queries for Sphinx usage.
+- [theHamsta/nvim-dap-virtual-text](https://github.com/theHamsta/nvim-dap-virtual-text): Displays values of variables at their definition as virtual text during debugging
