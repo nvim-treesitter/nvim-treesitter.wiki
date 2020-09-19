@@ -13,6 +13,8 @@ We're working to provide pre-compiled parser libraries soon. You can download pa
 
 https://github.com/nvim-treesitter/nvim-treesitter/suites/1185574404/artifacts/17388329
 
+The *.so files have to a directory `parser` in your runtime path (e.g. the `parser` directory of `nvim-treesitter`).
+
 ## Mingw toolchain
 
 Since this is using the well tested compilers that we use on Linux/MacOS it should work fairly easy and without any surprises.
