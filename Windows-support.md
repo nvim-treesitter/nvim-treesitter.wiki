@@ -14,7 +14,7 @@ nvim-treesitter will check whether the following executables are in `%PATH%`
 M.compilers = { vim.fn.getenv('CC'), "cc", "gcc", "clang" }
 ```
 
-You can change the order in which the compiler is chosen. The following will use `clang` for compiliation and `gcc` if it doesn't exist.
+You can change the order in which the compiler is chosen. The following will use `clang` for compiliation and `gcc` if `clang` is not executable.
 ```lua
 require 'nvim-treesitter.install'.compilers = { "clang", "gcc" }
 ```
