@@ -9,7 +9,7 @@ A C compiler is required to compile the parsers needed for nvim-treesitter.
 
 ## Pre-compiled parsers
 
-We're working to provide pre-compiled parser libraries soon. You can download parsers from our CI from this [PR](https://github.com/nvim-treesitter/nvim-treesitter/pull/417)
+We're working to provide pre-compiled parser libraries soon. You can download parsers from our CI from this [PR](https://github.com/nvim-treesitter/nvim-treesitter/pull/417):
 
 https://github.com/nvim-treesitter/nvim-treesitter/suites/1185574404/artifacts/17388329
 
