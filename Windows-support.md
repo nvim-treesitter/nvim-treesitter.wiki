@@ -18,6 +18,16 @@ Since this is using the well tested compilers that we use on Linux/MacOS it shou
 - Start Neovim in a refreshed environment: `refreshenv`
 - Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp` 
 
+## LLVM (Clang)
+
+- Install [git](https://git-scm.com/downloads)
+- Install LLVM
+     - Via [chocolatey](https://chocolatey.org/install): choco install llvm (in admin powershell)
+- Validate LLVM bin folder on PATH
+- Start Neovim in a refreshed environment: refreshenv
+- Install parsers in Neovim via :TSInstall c, :TSInstall cpp
+
+
 ## MSVC
 
 **Warning: cl.exe isn't supported at the moment! We need Windows users that can confirm that the issued compile commands are correct!**
@@ -35,4 +45,26 @@ We're working to provide pre-compiled parser libraries soon. You can download pa
 
 https://github.com/nvim-treesitter/nvim-treesitter/suites/1185574404/artifacts/17388329
 
-The *.so files have to a directory `parser` in your runtime path (e.g. the `parser` directory of `nvim-treesitter`).
+The `*.so` files have to a directory `parser` in your runtime path (e.g. the `parser` directory of `nvim-treesitter`).
+
+## Troubleshooting
+
+- Some users reported that `refreshenv` was not enough for gcc to compile the files correctly. They needed a reboot.
+
+- If you get this errors:
+
+1. `uv_dlopen` cant find module
+
+2. `*.so` is not valid WIN32 application
+
+Follow this steps:
+
+1. Install LLVM(for clang support) Instrucions are above.
+
+2. Remove other compilers from path(gcc/g++,MSVC).
+
+3. Reinstall or remove parser folder from `nvim/plugged/nvim-treesitter`.
+
+4. Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp` 
+
+Note: You can add back the removed compilers to path.
