@@ -8,7 +8,7 @@ Code at the left is using tree-sitter, and code at the right is using traditiona
 
 ![fennel example](https://user-images.githubusercontent.com/36493671/93671782-8da21d80-fac3-11ea-8136-5071c76d1a51.png)
 
-(_bottom right is using https://github.com/bakpakin/fennel.vim_)
+(_bottom right is using https://github.com/bakpakin/fennel.vim_ (regex-based), because there is no builtin highlighting for fennel (top right))
 
 ## Java
 
