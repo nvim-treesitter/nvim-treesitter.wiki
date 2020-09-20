@@ -6,3 +6,5 @@ Colorschemes that implement highlight groups from nvim-treesitter.
 ![](https://raw.githubusercontent.com/bluz71/misc-binaries/master/moonfly/javascript_moonfly.png)
 - [bluz71/vim-nightfly-colors](https://github.com/bluz71/vim-nightfly-guicolors)
 ![](https://raw.githubusercontent.com/bluz71/misc-binaries/master/nightfly/javascript_nightfly.png)
+- [kyazdani42/blue-moon](https://github.com/kyazdani42/blue-moon)
+![](https://raw.githubusercontent.com/kyazdani42/blue-moon/master/.github/typescript.png)
