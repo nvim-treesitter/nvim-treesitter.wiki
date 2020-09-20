@@ -2,9 +2,9 @@
 
 [Extra modules](https://github.com/nvim-treesitter/nvim-treesitter#defining-modules) for nvim-treesitter:
 
-- [nvim-treesitter-refactor](https://github.com/nvim-treesitter/nvim-treesitter-refactor):
+- [nvim-treesitter/nvim-treesitter-refactor](https://github.com/nvim-treesitter/nvim-treesitter-refactor):
   Highlight definitions, navigation and rename powered by nvim-treesitter.
-- [playground](https://github.com/nvim-treesitter/playground):
+- [nvim-treesitter/playground](https://github.com/nvim-treesitter/playground):
   View treesitter information directly in Neovim.
 
 ## Plugins
