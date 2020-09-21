@@ -12,8 +12,6 @@ Colorschemes that implement highlight groups from nvim-treesitter.
 
 ![](https://i.imgur.com/kuEJeuz.png)
 
-![](https://raw.githubusercontent.com/bluz71/misc-binaries/master/nightfly/javascript_nightfly.png)
-
 ## [kyazdani42/blue-moon](https://github.com/kyazdani42/blue-moon)
 
 ![](https://raw.githubusercontent.com/kyazdani42/blue-moon/master/.github/lua-query.png)
