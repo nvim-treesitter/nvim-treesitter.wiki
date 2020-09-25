@@ -21,3 +21,7 @@ Code at the left is using tree-sitter, and code at the right is using traditiona
 ## Python
 
 ![python example](https://user-images.githubusercontent.com/4975310/93649922-bac2d300-f9d2-11ea-838e-f68f155f9e50.png)
+
+## Typescript
+
+![typescript example](https://user-images.githubusercontent.com/145502/94308159-9da77a80-ff65-11ea-9de8-7be297148a25.png)
