@@ -15,3 +15,7 @@ Colorschemes that implement highlight groups from nvim-treesitter.
 ## [kyazdani42/blue-moon](https://github.com/kyazdani42/blue-moon)
 
 ![](https://raw.githubusercontent.com/kyazdani42/blue-moon/master/.github/lua-query.png)
+
+## [Iron-E/nvim-highlite](https://github.com/Iron-E/nvim-highlite)
+
+![](https://github.com/Iron-E/nvim-highlite/blob/master/media/preview.png)
