@@ -19,3 +19,7 @@ Colorschemes that implement highlight groups from nvim-treesitter.
 ## [Iron-E/nvim-highlite](https://github.com/Iron-E/nvim-highlite)
 
 ![](https://github.com/Iron-E/nvim-highlite/blob/master/media/preview.png)
+
+## [rockerBOO/boo-colorscheme-nvim](https://github.com/rockerBOO/boo-colorscheme-nvim)
+
+![rockerBOO/boo-colorscheme-nvim](https://user-images.githubusercontent.com/15027/98894239-5bcd8780-2472-11eb-9ca4-a2c3142a848a.png)
