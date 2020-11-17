@@ -23,3 +23,7 @@ Colorschemes that implement highlight groups from nvim-treesitter.
 ## [rockerBOO/boo-colorscheme-nvim](https://github.com/rockerBOO/boo-colorscheme-nvim)
 
 ![rockerBOO/boo-colorscheme-nvim](https://user-images.githubusercontent.com/15027/98894239-5bcd8780-2472-11eb-9ca4-a2c3142a848a.png)
+
+## [jim-at-jibba/ariake-vim-colors](https://github.com/jim-at-jibba/ariake-vim-colors)
+
+![jim-at-jibba/ariake-vim-colors](https://github.com/jim-at-jibba/ariake-vim-colors/blob/master/assets/tsx.png)
