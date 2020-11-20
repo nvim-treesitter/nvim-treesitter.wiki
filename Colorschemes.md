@@ -1,5 +1,7 @@
 Colorschemes that implement highlight groups from nvim-treesitter.
 
+_If you need a place to upload images, you can do it in [#494](https://github.com/nvim-treesitter/nvim-treesitter/issues/494)_.
+
 ## [sainnhe/sonokai](https://github.com/sainnhe/sonokai)
 
 ![](https://user-images.githubusercontent.com/37491630/87916859-a03dad80-caa6-11ea-9694-b34c4a980672.png)
