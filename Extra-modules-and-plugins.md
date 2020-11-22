@@ -8,6 +8,8 @@
   Textobjects defined by tree-sitter queries.
 - [nvim-treesitter/playground](https://github.com/nvim-treesitter/playground):
   View treesitter information directly in Neovim.
+- [romgrk/nvim-treesitter-context](https://github.com/romgrk/nvim-treesitter-context): Always 
+show current function context.
 
 ## Plugins
 
