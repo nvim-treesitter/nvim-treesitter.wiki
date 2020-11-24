@@ -10,7 +10,7 @@ _If you need a place to upload images, you can do it in [#494](https://github.co
 
 ![](https://i.imgur.com/rZ7IPAb.png)
 
-## [bluz71/vim-nightfly-colors](https://github.com/bluz71/vim-nightfly-guicolors)
+## [bluz71/vim-nightfly-guicolors](https://github.com/bluz71/vim-nightfly-guicolors)
 
 ![](https://i.imgur.com/kuEJeuz.png)
 
