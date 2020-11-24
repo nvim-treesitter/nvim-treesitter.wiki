@@ -10,6 +10,7 @@
   View treesitter information directly in Neovim.
 - [romgrk/nvim-treesitter-context](https://github.com/romgrk/nvim-treesitter-context): Always 
 show current function context.
+- [p00f/nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow): Rainbow parentheses powered by tree-sitter
 
 ## Plugins
 
