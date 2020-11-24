@@ -29,3 +29,49 @@ _If you need a place to upload images, you can do it in [#494](https://github.co
 ## [jim-at-jibba/ariake-vim-colors](https://github.com/jim-at-jibba/ariake-vim-colors)
 
 ![jim-at-jibba/ariake-vim-colors](https://github.com/jim-at-jibba/ariake-vim-colors/blob/master/assets/tsx.png)
+
+## [ChristianChiarulli/nvcode-color-schemes.vim](https://github.com/ChristianChiarulli/nvcode-color-schemes.vim)
+
+![ChristianChiarulli/nvcode-color-schemes.vim](https://github.com/ChristianChiarulli/nvcode-color-schemes.vim/blob/master/assets/react.png)
+
+## [mhartington/oceanic-next](https://github.com/mhartington/oceanic-next)
+
+![mhartington/oceanic-next](https://raw.githubusercontent.com/mhartington/oceanic-next/master/oceanic-next-dark.nvim.png)
+
+## [glepnir/zephyr-nvim](https://github.com/glepnir/zephyr-nvim)
+
+![glepnir/zephyr-nvim](https://user-images.githubusercontent.com/41671631/97704427-56288700-1aed-11eb-88fc-c26bdc0397f4.png)
+
+## [Th3Whit3Wolf/onebuddy](https://github.com/Th3Whit3Wolf/onebuddy)
+
+Dark
+
+![Th3Whit3Wolf/onebuddy Dark](https://github.com/Th3Whit3Wolf/onebuddy/blob/main/assets/dark.png)
+
+Light
+
+![Th3Whit3Wolf/onebuddy Light](https://github.com/Th3Whit3Wolf/onebuddy/blob/main/assets/light.png)
+
+## [RishabhRD/nvim-rdark](https://github.com/RishabhRD/nvim-rdark)
+
+![RishabhRD/nvim-rdark](https://github.com/RishabhRD/nvim-rdark/blob/master/media/nvim-rdark.png)
+
+## [ishan9299/modus-theme-vim](https://github.com/ishan9299/modus-theme-vim)
+
+Dark
+
+![ishan9299/modus-theme-vim Dark](https://github.com/ishan9299/modus-theme-vim/blob/master/screenshots/modus-vivendi.png)
+
+Light
+
+![ishan9299/modus-theme-vim Light](https://github.com/ishan9299/modus-theme-vim/blob/master/screenshots/modus-operandi.png)
+
+## [sainnhe/edge](https://github.com/sainnhe/edge)
+
+Dark
+
+![sainnhe/edge Dark](https://user-images.githubusercontent.com/37491630/89113527-e0d4f800-d4a4-11ea-97d0-bcb223213e77.png)
+
+Light
+
+![sainnhe/edge Light](https://user-images.githubusercontent.com/37491630/89113528-e3375200-d4a4-11ea-905a-c5007e78dba0.png)
