@@ -1,4 +1,4 @@
-(Fro now this is just a copy paste from [this comment](https://github.com/nvim-treesitter/nvim-treesitter/issues/484#issuecomment-694388223))
+(For now this is just a copy paste from [this comment](https://github.com/nvim-treesitter/nvim-treesitter/issues/484#issuecomment-694388223))
 
 The take home message is :
 
