@@ -7,7 +7,7 @@ The take home message is :
 # Treesitter
   - A library : meaning you can bundle it fairly easily (as long as you load the parsers correctly), and it is just a C function call away
   - Made for parsing files : meaning all the information you will get will come from that one file (but you can still do some searches through it)
-  - Incrementally : this is meant to parse really really fast, while initila parsing will go as usal, incremental parsing will go fast
+  - Incrementally : this is meant to parse really really fast, while initial parsing will go as usual, incremental parsing will go fast
   - With error recovery : that is worth a book, but that's what makes tree-sitter awesome, any syntax error will not mess up the highlighting of the whole file, and truly allow parsing on _every_ keystroke
   - Open-source : we can fork it, and just maintain it ourselves, there has already been some PRs from us
 
