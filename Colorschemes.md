@@ -79,3 +79,13 @@ Light
 ## [vigoux/oak](https://github.com/vigoux/oak)
 
 ![vigoux/oak](https://i.imgur.com/iylXuX2.png)
+
+## [Th3Whit3Wolf/one-nvim](https://github.com/Th3Whit3Wolf/one-nvim)
+
+Dark
+
+![Th3Whit3Wolf/one-nvim Dark](https://github.com/Th3Whit3Wolf/one-nvim/blob/main/assets/dark.png)
+
+Light
+
+![Th3Whit3Wolf/one-nvim Light](https://github.com/Th3Whit3Wolf/one-nvim/blob/main/assets/light.png)
