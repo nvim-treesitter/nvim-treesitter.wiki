@@ -89,3 +89,7 @@ Dark
 Light
 
 ![Th3Whit3Wolf/one-nvim Light](https://github.com/Th3Whit3Wolf/one-nvim/blob/main/assets/light.png)
+
+## [bkegley/gloombuddy](https://github.com/bkegley/gloombuddy)
+
+![bkegley/gloombuddy](https://github.com/bkegley/gloombuddy/blob/main/assets/gloombuddy.png)
