@@ -97,3 +97,13 @@ Light
 ## [PHSix/nvim-hybrid](https://github.com/PHSix/nvim-hybrid)
 
 ![PHSix/nvim-hybrid](https://github.com/PHSix/nvim-hybrid/blob/main/screenfetch/screenfetch1.png)
+
+## [Th3Whit3Wolf/space-nvim](https://github.com/Th3Whit3Wolf/space-nvim)
+
+Dark
+
+![Th3Whit3Wolf/space-nvim Dark](https://github.com/Th3Whit3Wolf/space-nvim/blob/main/assets/dark.png)
+
+Light
+
+![Th3Whit3Wolf/space-nvim Light](https://github.com/Th3Whit3Wolf/space-nvim/blob/main/assets/light.png)
