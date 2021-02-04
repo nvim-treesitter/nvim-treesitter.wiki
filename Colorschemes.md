@@ -93,3 +93,7 @@ Light
 ## [bkegley/gloombuddy](https://github.com/bkegley/gloombuddy)
 
 ![bkegley/gloombuddy](https://github.com/bkegley/gloombuddy/blob/main/assets/gloombuddy.png)
+
+## [PHSix/nvim-hybrid](https://github.com/PHSix/nvim-hybrid)
+
+![PHSix/nvim-hybrid](https://github.com/PHSix/nvim-hybrid/blob/main/screenfetch/screenfetch1.png)
