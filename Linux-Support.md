@@ -1,8 +1,6 @@
 ## Fedora
 
-#### "Error during compilation"
-
-[Issue](https://github.com/nvim-treesitter/nvim-treesitter/issues/961)
+#### [#961](https://github.com/nvim-treesitter/nvim-treesitter/issues/961) "Error during compilation"
 
 Install `gcc-c++`
 ```
