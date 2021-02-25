@@ -107,3 +107,13 @@ Dark
 Light
 
 ![Th3Whit3Wolf/space-nvim Light](https://github.com/Th3Whit3Wolf/space-nvim/blob/main/assets/light.png)
+
+## [npxbr/gruvbox](https://github.com/npxbr/gruvbox.nvim)
+
+Dark
+
+![npxbr/gruvbox Dark](https://i.postimg.cc/66fSHrV8/Screenshot-from-2021-02-25-11-41-18.png)
+
+Light
+
+![npxbr/gruvbox Light](https://i.postimg.cc/pXVS3mkq/Screenshot-from-2021-02-25-11-41-33.png)
