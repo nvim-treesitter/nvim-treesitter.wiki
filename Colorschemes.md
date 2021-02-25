@@ -117,3 +117,7 @@ Dark
 Light
 
 ![npxbr/gruvbox Light](https://i.postimg.cc/pXVS3mkq/Screenshot-from-2021-02-25-11-41-33.png)
+
+## [yonlu/omni](https://github.com/yonlu/omni.vim)
+
+![yonlu/omni](https://i.ibb.co/4Tzk7hH/omni-vim.png)
