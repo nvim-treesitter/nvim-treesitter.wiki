@@ -5,13 +5,12 @@ A C compiler is required to compile the parsers needed for nvim-treesitter.
 - Please extend this article
 - Report issues when using the plugin with Windows
 - Create a issue if you wish to be able download pre-compiled parsers with `:TSInstall`
-- Help to support MSVC toolchain
 
 ## Which C compiler will be used?
 
 nvim-treesitter will check whether the following executables are in `%PATH%` 
 ```lua
-M.compilers = { vim.fn.getenv('CC'), "cc", "gcc", "clang" }
+M.compilers = { vim.fn.getenv('CC'), "cc", "gcc", "clang", "cl" }
 ```
 
 You can change the order in which the compiler is chosen. The following will use `clang` for compiliation and `gcc` if `clang` is not executable.
@@ -33,7 +32,7 @@ Since this is using the well tested compilers that we use on Linux/MacOS it shou
 
 - Install [git](https://git-scm.com/downloads) (not required on newer versions of Windows 10, `tar` is installed and `curl` is bundled with Neovim)
 - Install LLVM
-     - Via [chocolatey](https://chocolatey.org/install): choco install llvm (in admin powershell)
+     - Via [chocolatey](https://chocolatey.org/install): `choco install llvm` (in admin powershell)
 - Validate LLVM bin folder on PATH
 - Start Neovim in a refreshed environment: `refreshenv`
 - Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp`
@@ -41,22 +40,20 @@ Since this is using the well tested compilers that we use on Linux/MacOS it shou
 
 ## MSVC
 
-**Warning: cl.exe isn't supported at the moment! We need Windows users that can confirm that the issued compile commands are correct!**
+You can get the MSVC toolchain here: [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019)
 
-You can get the MSVC toolchain here: https://visualstudio.microsoft.com/de/downloads/ (Visual Studio Build Tools)
-
-Try out https://github.com/nvim-treesitter/nvim-treesitter/pull/347 (check the changes introduced by this PR first).
 Ensure that Neovim is launched in a environment where `cl.exe` is available (e.g. Visual Studio developer console).
-Then, you should be able to compile parsers with `:TSInstall c`. Please try out pure C parsers `:TSInstall c` and parsers with C++ scanners `:TSInstall cpp`.
+Then, you should be able to compile parsers e.g. with `:TSInstall c`.
 
 
 ## Pre-compiled parsers
 
-We're working to provide pre-compiled parser libraries soon. You can download parsers from our CI from this [PR](https://github.com/nvim-treesitter/nvim-treesitter/pull/417):
+You can download parsers from our CI via [Actions](https://github.com/nvim-treesitter/nvim-treesitter/actions/workflows/test.yml).
+There you need to select from which workflow run you want to download artifacts(pre-compiled parsers). After choosing workflow run scroll down to artifacts and download preferred one.
 
-https://github.com/nvim-treesitter/nvim-treesitter/suites/1185574404/artifacts/17388329
+**Warning: `parsers-windows-latest-gcc-x86_64` are built via frozen Mingw 8.1.0 version on CI. This compiler seems to add dependencies on `libstdc++-6.dll` and `libgcc_s_seh-1.dll` for parsers with C++ scanners. These dependencies may cause inability to load particular parser.**
 
-The `*.so` files have to a directory `parser` in your runtime path (e.g. the `parser` directory of `nvim-treesitter`).
+The `*.so` files have to be placed into a directory `parser` in your runtime path (e.g. the `parser` directory of `nvim-treesitter`).
 
 ## Troubleshooting
 
