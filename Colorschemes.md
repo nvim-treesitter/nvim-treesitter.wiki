@@ -121,3 +121,17 @@ Light
 ## [yonlu/omni](https://github.com/yonlu/omni.vim)
 
 ![yonlu/omni](https://i.ibb.co/4Tzk7hH/omni-vim.png)
+
+## [ray-x/aurora](https://github.com/ray-x/aurora)
+
+![ray-x/aurora syntax color highlight](https://raw.githubusercontent.com/ray-x/files/master/img/aurora/syntaxhighlight.jpg)
+
+![ray-x/aurora color palettes](https://raw.githubusercontent.com/ray-x/files/master/img/aurora/colorpalettes.jpg)
+
+## [novakne/kosmikoa\.nvim](https://github.com/novakne/kosmikoa.nvim)
+
+![kosmikoa\.nvim](https://raw.githubusercontent.com/novakne/kosmikoa.nvim/main/.assets/lua_treesitter.png)
+
+## [tanvirtin/nvim\-monokai](https://github.com/tanvirtin/nvim-monokai)
+
+![tanvirtin/nvim\-monokai](https://user-images.githubusercontent.com/25164326/110258756-32c98900-7f72-11eb-8bfa-c526a893a3dc.png)
