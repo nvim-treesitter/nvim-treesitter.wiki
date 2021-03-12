@@ -135,3 +135,7 @@ Light
 ## [tanvirtin/nvim\-monokai](https://github.com/tanvirtin/nvim-monokai)
 
 ![tanvirtin/nvim\-monokai](https://user-images.githubusercontent.com/25164326/110258756-32c98900-7f72-11eb-8bfa-c526a893a3dc.png)
+
+## [nekonako/xresources\-nvim](https://github.com/nekonako/xresources-nvim)
+
+![nekonako/xresources\-nvim](https://raw.githubusercontent.com/nekonako/xresources-nvim/master/shot.png)
