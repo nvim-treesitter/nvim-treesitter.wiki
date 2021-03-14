@@ -139,3 +139,7 @@ Light
 ## [nekonako/xresources\-nvim](https://github.com/nekonako/xresources-nvim)
 
 ![nekonako/xresources\-nvim](https://raw.githubusercontent.com/nekonako/xresources-nvim/master/shot.png)
+
+## [savq/melange](https://github.com/savq/melange)
+
+![savq/melange](https://raw.githubusercontent.com/savq/melange/master/assets/screenshot-ch20rs.png)
