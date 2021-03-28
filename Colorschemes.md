@@ -155,3 +155,7 @@ Light
 ## [nekonako/xresources-nvim](https://github.com/nekonako/xresources-nvim)
 
 ![nekonako/xresources-nvim](https://raw.githubusercontent.com/nekonako/xresources-nvim/master/shot.png)
+
+## [marko-cerovac/material.nvim](https://github.com/marko-cerovac/material.nvim)
+
+![marko-cerovac/material.nvim](https://raw.githubusercontent.com/marko-cerovac/material.nvim/main/media/Material.png)
