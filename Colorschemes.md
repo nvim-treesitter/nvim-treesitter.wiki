@@ -147,3 +147,7 @@ Light
 ## [fenetikm/falcon](https://github.com/fenetikm/falcon)
 
 ![fenetikm/falcon](https://raw.githubusercontent.com/fenetikm/falcon/master/support/hero2.png)
+
+## [maaslalani/nordbuddy](https://github.com/maaslalani/nordbuddy)
+
+![maaslalani/nordbuddy](https://user-images.githubusercontent.com/42545625/102567325-4ec63880-40af-11eb-9822-aa85f77c9584.png)
