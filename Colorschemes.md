@@ -159,3 +159,7 @@ Light
 ## [marko-cerovac/material.nvim](https://github.com/marko-cerovac/material.nvim)
 
 ![marko-cerovac/material.nvim](https://raw.githubusercontent.com/marko-cerovac/material.nvim/main/media/Material.png)
+
+## [MordechaiHadad/nvim-papadark](https://github.com/MordechaiHadad/nvim-papadark)
+
+![MordechaiHadad/nvim-papadark](https://raw.githubusercontent.com/MordechaiHadad/nvim-papadark/master/resources/cpp.png)
