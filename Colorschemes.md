@@ -189,3 +189,13 @@ monokai
 paraiso
 
 ![paraiso RRethy/nvim-base16](https://user-images.githubusercontent.com/21000943/111041837-4d837e00-8408-11eb-89db-ed9c3884aa61.png)
+
+## [ishan9299/nvim-solarized-lua](https://github.com/ishan9299/nvim-solarized-lua)
+
+Dark
+
+![ishan9299/nvim-solarized-lua Dark](https://user-images.githubusercontent.com/47824004/113275791-c9346480-92fc-11eb-8878-2504eda2a5c9.png)
+
+Light
+
+![ishan9299/nvim-solarized-lua Light](https://user-images.githubusercontent.com/47824004/113275723-b4f06780-92fc-11eb-97e6-23dce847e0a7.png)
