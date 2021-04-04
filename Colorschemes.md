@@ -203,3 +203,7 @@ Light
 ## [Matsuuu/pinkmare](https://github.com/Matsuuu/pinkmare)
 
 ![Matsuuu/pinkmare](https://raw.githubusercontent.com/Matsuuu/pinkmare/main/images/js.png)
+
+## [Mofiqul/vim-code-dark](https://github.com/Mofiqul/vim-code-dark)
+
+![Mofiqul/vim-code-dark](https://cloud.githubusercontent.com/assets/10374559/23341312/1961f416-fc45-11e6-83ba-d7180c5fdd6d.png)
