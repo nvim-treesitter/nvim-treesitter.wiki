@@ -199,3 +199,7 @@ Dark
 Light
 
 ![ishan9299/nvim-solarized-lua Light](https://user-images.githubusercontent.com/47824004/113275723-b4f06780-92fc-11eb-97e6-23dce847e0a7.png)
+
+## [Matsuuu/pinkmare](https://github.com/Matsuuu/pinkmare)
+
+![Matsuuu/pinkmare](https://raw.githubusercontent.com/Matsuuu/pinkmare/main/images/js.png)
