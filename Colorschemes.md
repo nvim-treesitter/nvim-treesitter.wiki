@@ -206,4 +206,14 @@ Light
 
 ## [Mofiqul/vim-code-dark](https://github.com/Mofiqul/vim-code-dark)
 
-![Mofiqul/vim-code-dark](https://cloud.githubusercontent.com/assets/10374559/23341312/1961f416-fc45-11e6-83ba-d7180c5fdd6d.png)
+256 colors
+
+![256 colors Mofiqul/vim-code-dark](https://cloud.githubusercontent.com/assets/10374559/23342967/e61e28c6-fc63-11e6-9ccf-d6189b9e1b61.png)
+
+8/16 colors
+
+![8/16 colors Mofiqul/vim-code-dark](https://cloud.githubusercontent.com/assets/10374559/23341713/0e8dd778-fc4d-11e6-8430-b11f161305d7.png)
+
+Color Palette
+
+![Color Palette Mofiqul/vim-code-dark](https://cloud.githubusercontent.com/assets/10374559/23341312/1961f416-fc45-11e6-83ba-d7180c5fdd6d.png)
