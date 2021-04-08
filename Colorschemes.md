@@ -217,3 +217,13 @@ Light
 Color Palette
 
 ![Color Palette Mofiqul/vim-code-dark](https://cloud.githubusercontent.com/assets/10374559/23341312/1961f416-fc45-11e6-83ba-d7180c5fdd6d.png)
+
+## [olimorris/onedark.nvim](https://github.com/olimorris/onedark.nvim)
+
+Dark
+
+![Dark olimorris/onedark.nvim](https://raw.githubusercontent.com/olimorris/onedark.nvim/master/screenshots/dark.png)
+
+Light
+
+![Light olimorris/onedark.nvim](https://raw.githubusercontent.com/olimorris/onedark.nvim/master/screenshots/light.png)
