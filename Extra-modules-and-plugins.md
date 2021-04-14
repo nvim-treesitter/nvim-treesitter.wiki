@@ -11,6 +11,7 @@
 - [romgrk/nvim-treesitter-context](https://github.com/romgrk/nvim-treesitter-context): Always 
 show current function context.
 - [p00f/nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow): Rainbow parentheses powered by tree-sitter
+- [theHamsta/nvim-treesitter-pairs](https://github.com/theHamsta/nvim-treesitter-pairs): Define your pairs for `%` with tree-sitter
 
 ## Plugins
 
