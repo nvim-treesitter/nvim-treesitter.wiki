@@ -227,3 +227,17 @@ Dark
 Light
 
 ![Light olimorris/onedark.nvim](https://raw.githubusercontent.com/olimorris/onedark.nvim/master/screenshots/light.png)
+
+## [DilanGMB/nightbuddy](https://github.com/DilanGMB/nightbuddy)
+
+Twilight
+
+![Twilight DilanGMB/nightbuddy](https://raw.githubusercontent.com/DilanGMB/nightbuddy/main/media/twilight.gif)
+
+Night
+
+![Night DilanGMB/nightbuddy](https://raw.githubusercontent.com/DilanGMB/nightbuddy/main/media/night.gif)
+
+Midnight
+
+![Midnight DilanGMB/nightbuddy](https://raw.githubusercontent.com/DilanGMB/nightbuddy/main/media/midnight.gif)
