@@ -241,3 +241,13 @@ Night
 Midnight
 
 ![Midnight DilanGMB/nightbuddy](https://raw.githubusercontent.com/DilanGMB/nightbuddy/main/media/midnight.gif)
+
+## [folke/tokyonight.nvim](https://github.com/folke/tokyonight.nvim)
+
+Storm
+
+![Storm folke/tokyonight.nvim](https://user-images.githubusercontent.com/292349/115295095-3a9e5080-a10e-11eb-9aed-6054488c46ce.png)
+
+Night
+
+![Night folke/tokyonight.nvim](https://user-images.githubusercontent.com/292349/115295327-7afdce80-a10e-11eb-89b3-2591262bf95a.png)
