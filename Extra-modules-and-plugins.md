@@ -16,9 +16,13 @@ show current function context.
 ## Plugins
 
 Plugins powered by nvim-treesitter:
-
 - [stsewd/sphinx.nvim](https://github.com/stsewd/sphinx.nvim):
   Extends RST queries for Sphinx usage.
 - [theHamsta/nvim-dap-virtual-text](https://github.com/theHamsta/nvim-dap-virtual-text): Displays values of variables at their definition as virtual text during debugging
 - [romgrk/nvim-treesitter-context](https://github.com/romgrk/nvim-treesitter-context): Shows the current function/class as float window at the top of the window
 - [JoosepAlviste/nvim-ts-context-commentstring](https://github.com/JoosepAlviste/nvim-ts-context-commentstring): Sets the `commentstring` based on tree-sitter queries
+
+Highlight extensions:
+
+- [theHamsta/nvim-treesitter-commonlisp](https://github.com/theHamsta/nvim-treesitter-commonlisp): 
+  Adds highlighting for functions and macros for the `cl` namespace
