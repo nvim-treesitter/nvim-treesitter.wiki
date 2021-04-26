@@ -154,7 +154,25 @@ Light
 
 ## [marko-cerovac/material.nvim](https://github.com/marko-cerovac/material.nvim)
 
-![marko-cerovac/material.nvim](https://raw.githubusercontent.com/marko-cerovac/material.nvim/main/media/Material.png)
+Deep ocean
+
+![Deep ocean marko-cerovac/material.nvim](https://raw.githubusercontent.com/marko-cerovac/material.nvim/pure-lua/media/deep-ocean.png)
+
+Oceanic
+
+![Oceanic marko-cerovac/material.nvim](https://raw.githubusercontent.com/marko-cerovac/material.nvim/pure-lua/media/oceanic.png)
+
+Palenight
+
+![Palenight marko-cerovac/material.nvim](https://raw.githubusercontent.com/marko-cerovac/material.nvim/pure-lua/media/palenight.png)
+
+Lighter
+
+![Lighter marko-cerovac/material.nvim](https://raw.githubusercontent.com/marko-cerovac/material.nvim/pure-lua/media/lighter.png)
+
+Darker
+
+![Darker marko-cerovac/material.nvim](https://raw.githubusercontent.com/marko-cerovac/material.nvim/pure-lua/media/darker.png)
 
 ## [MordechaiHadad/nvim-papadark](https://github.com/MordechaiHadad/nvim-papadark)
 
