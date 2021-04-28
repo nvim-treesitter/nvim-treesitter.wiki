@@ -273,3 +273,7 @@ Night
 Day
 
 ![Day folke/tokyonight.nvim](https://user-images.githubusercontent.com/292349/115996270-78c6c480-a593-11eb-8ed0-7d1400b058f5.png)
+
+## [1995parham/naz.vim](https://github.com/1995parham/naz.vim)
+
+![1995parham/naz.vim](https://raw.githubusercontent.com/1995parham/naz.vim/main/screenshots/html.png)
