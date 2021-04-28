@@ -269,3 +269,7 @@ Storm
 Night
 
 ![Night folke/tokyonight.nvim](https://user-images.githubusercontent.com/292349/115295327-7afdce80-a10e-11eb-89b3-2591262bf95a.png)
+
+Day
+
+![Day folke/tokyonight.nvim](https://user-images.githubusercontent.com/292349/115996270-78c6c480-a593-11eb-8ed0-7d1400b058f5.png)
