@@ -176,7 +176,7 @@ Darker
 
 ## [MordechaiHadad/nvim-papadark](https://github.com/MordechaiHadad/nvim-papadark)
 
-![MordechaiHadad/nvim-papadark](https://raw.githubusercontent.com/MordechaiHadad/nvim-papadark/master/resources/cpp.png)
+![MordechaiHadad/nvim-papadark](https://raw.githubusercontent.com/MordechaiHadad/nvim-papadark/master/assets/code.png)
 
 ## [RRethy/nvim-base16](https://github.com/RRethy/nvim-base16)
 
