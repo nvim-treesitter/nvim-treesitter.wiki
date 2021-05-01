@@ -142,7 +142,7 @@ Light
 
 ## [savq/melange](https://github.com/savq/melange)
 
-![savq/melange](https://raw.githubusercontent.com/savq/melange/master/assets/screenshot2021-03-27.png)
+![savq/melange](https://raw.githubusercontent.com/savq/melange/master/.assets/screenshot2021-03-27.png)
 
 ## [fenetikm/falcon](https://github.com/fenetikm/falcon)
 
