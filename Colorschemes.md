@@ -277,3 +277,7 @@ Day
 ## [1995parham/naz.vim](https://github.com/1995parham/naz.vim)
 
 ![1995parham/naz.vim](https://raw.githubusercontent.com/1995parham/naz.vim/main/screenshots/html.png)
+
+## [elianiva/gruvy.nvim](https://github.com/elianiva/gruvy.nvim)
+
+![elianiva/gruvy.nvim](https://raw.githubusercontent.com/elianiva/gruvy.nvim/master/asdf.png)
