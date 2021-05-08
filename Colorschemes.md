@@ -285,3 +285,7 @@ Day
 ## [shaunsingh/moonlight.nvim](https://github.com/shaunsingh/moonlight.nvim)
 
 ![shaunsingh/moonlight.nvim](https://user-images.githubusercontent.com/71196912/117555317-2f16b900-b02c-11eb-817c-f7e828c4abc0.png)
+
+## [klooj/noogies](https://github.com/klooj/noogies)
+
+![klooj/noogies](https://user-images.githubusercontent.com/57016271/117521872-1bad1480-af7e-11eb-80ab-cf867f4ced41.png)
