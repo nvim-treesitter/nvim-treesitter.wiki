@@ -281,3 +281,7 @@ Day
 ## [elianiva/gruvy.nvim](https://github.com/elianiva/gruvy.nvim)
 
 ![elianiva/gruvy.nvim](https://raw.githubusercontent.com/elianiva/gruvy.nvim/master/asdf.png)
+
+## [shaunsingh/moonlight.nvim](https://github.com/shaunsingh/moonlight.nvim)
+
+![shaunsingh/moonlight.nvim](https://user-images.githubusercontent.com/71196912/117555317-2f16b900-b02c-11eb-817c-f7e828c4abc0.png)
