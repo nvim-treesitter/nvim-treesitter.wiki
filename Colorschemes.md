@@ -289,3 +289,7 @@ Day
 ## [klooj/noogies](https://github.com/klooj/noogies)
 
 ![klooj/noogies](https://user-images.githubusercontent.com/57016271/117521872-1bad1480-af7e-11eb-80ab-cf867f4ced41.png)
+
+## [kuznetsss/meadow-nvim](https://github.com/kuznetsss/meadow-nvim)
+
+![kuznetsss/meadow-nvim](https://raw.githubusercontent.com/kuznetsss/meadow-nvim/media/media/lua.png)
