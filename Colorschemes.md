@@ -301,3 +301,14 @@ Day
 ## [shaunsingh/nord.nvim](https://github.com/shaunsingh/nord.nvim)
 
 ![shaunsingh/nord.nvim](https://user-images.githubusercontent.com/71196912/118406380-d78ad580-b649-11eb-945c-5988fa717f39.jpg)
+
+## [rafamadriz/neon](https://github.com/rafamadriz/neon)
+
+#### Default
+![2021-May-16](https://user-images.githubusercontent.com/67771985/118415313-26ac2700-b699-11eb-9a6b-bff9299b77d7.png)
+
+#### Dark
+![2021-May-16_1](https://user-images.githubusercontent.com/67771985/118415334-3d527e00-b699-11eb-9fe3-4de91a41816e.png)
+
+#### Light 
+![2021-May-16_2](https://user-images.githubusercontent.com/67771985/118415337-43e0f580-b699-11eb-98bb-3c9eba7501bd.png)
