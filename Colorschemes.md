@@ -297,3 +297,7 @@ Day
 ## [navarasu/onedark.nvim](https://github.com/navarasu/onedark.nvim)
 
 ![navarasu/onedark.nvim](https://user-images.githubusercontent.com/20145075/118363557-97c4df00-b5b2-11eb-8be5-8fdf3b71948b.png)
+
+## [shaunsingh/nord.nvim](https://github.com/shaunsingh/nord.nvim)
+
+![shaunsingh/nord.nvim](https://user-images.githubusercontent.com/71196912/118406380-d78ad580-b649-11eb-945c-5988fa717f39.jpg)
