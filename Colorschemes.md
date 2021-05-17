@@ -312,3 +312,7 @@ Day
 
 #### Light 
 ![2021-May-16_2](https://user-images.githubusercontent.com/67771985/118415337-43e0f580-b699-11eb-98bb-3c9eba7501bd.png)
+
+## [briones-gabriel/darcula-solid.nvim](https://github.com/briones-gabriel/darcula-solid.nvim)
+
+![briones-gabriel/darcula-solid.nvim](https://raw.githubusercontent.com/briones-gabriel/darcula-solid.nvim/main/resources/darcula-solid-example.png)
