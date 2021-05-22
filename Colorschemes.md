@@ -295,7 +295,7 @@ Day
 ![kuznetsss/meadow-nvim](https://raw.githubusercontent.com/kuznetsss/meadow-nvim/media/media/lua.png)
 
 ## [navarasu/onedark.nvim](https://github.com/navarasu/onedark.nvim)
-A Dark Theme for neovim 0.5 based on [Atom One Dark Theme] + 4 color variants
+A Dark Theme based on [Atom One Dark Theme] + 4 color variants
 #### Dark - Default
 ![onedark-dark](https://user-images.githubusercontent.com/20145075/119232462-14236900-bb43-11eb-9eef-298b30359e40.png)
 #### Darker
