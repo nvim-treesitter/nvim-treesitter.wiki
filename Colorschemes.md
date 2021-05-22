@@ -295,9 +295,17 @@ Day
 ![kuznetsss/meadow-nvim](https://raw.githubusercontent.com/kuznetsss/meadow-nvim/media/media/lua.png)
 
 ## [navarasu/onedark.nvim](https://github.com/navarasu/onedark.nvim)
-
-![navarasu/onedark.nvim](https://user-images.githubusercontent.com/20145075/118363557-97c4df00-b5b2-11eb-8be5-8fdf3b71948b.png)
-
+A Dark Theme for neovim 0.5 based on [Atom One Dark Theme] + 4 color variants
+#### Dark - Default
+![onedark-dark](https://user-images.githubusercontent.com/20145075/119232462-14236900-bb43-11eb-9eef-298b30359e40.png)
+#### Darker
+![onedark-darker](https://user-images.githubusercontent.com/20145075/119232750-028e9100-bb44-11eb-817e-0d872facddcc.png)
+#### Cool
+![onedark-cool](https://user-images.githubusercontent.com/20145075/119233009-a9732d00-bb44-11eb-915f-51fba1abfd3b.png)
+#### Warm
+![onedark-warm](https://user-images.githubusercontent.com/20145075/119233022-b859df80-bb44-11eb-9e05-b618b95f0cf8.png)
+#### Deep
+![onedark-deep](https://user-images.githubusercontent.com/20145075/119233058-d45d8100-bb44-11eb-9c51-593eb4526e01.png)
 ## [shaunsingh/nord.nvim](https://github.com/shaunsingh/nord.nvim)
 
 ![shaunsingh/nord.nvim](https://user-images.githubusercontent.com/71196912/118406380-d78ad580-b649-11eb-945c-5988fa717f39.jpg)
