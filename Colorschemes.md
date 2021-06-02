@@ -324,3 +324,7 @@ A Dark Theme based on [Atom One Dark Theme] + 4 color variants
 ## [briones-gabriel/darcula-solid.nvim](https://github.com/briones-gabriel/darcula-solid.nvim)
 
 ![briones-gabriel/darcula-solid.nvim](https://raw.githubusercontent.com/briones-gabriel/darcula-solid.nvim/main/resources/darcula-solid-example.png)
+
+## [shaunsingh/solarized\.nvim](https://github.com/shaunsingh/solarized.nvim)
+
+![shaunsingh/solarized\.nvim](https://user-images.githubusercontent.com/71196912/120370710-f2647780-c2e2-11eb-87af-6835fc8a7783.png)
