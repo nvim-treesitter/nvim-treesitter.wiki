@@ -328,3 +328,7 @@ A Dark Theme based on [Atom One Dark Theme] + 4 color variants
 ## [shaunsingh/solarized\.nvim](https://github.com/shaunsingh/solarized.nvim)
 
 ![shaunsingh/solarized\.nvim](https://user-images.githubusercontent.com/71196912/120370710-f2647780-c2e2-11eb-87af-6835fc8a7783.png)
+
+## [shaunsingh/seoul256.nvim](https://github.com/shaunsingh/seoul256.nvim)
+
+![shaunsingh/seoul256.nvim](https://user-images.githubusercontent.com/71196912/120392089-0073c180-c2fe-11eb-9614-d9d957dc1674.png)
