@@ -332,3 +332,7 @@ A Dark Theme based on [Atom One Dark Theme] + 4 color variants
 ## [shaunsingh/seoul256.nvim](https://github.com/shaunsingh/seoul256.nvim)
 
 ![shaunsingh/seoul256.nvim](https://user-images.githubusercontent.com/71196912/120392089-0073c180-c2fe-11eb-9614-d9d957dc1674.png)
+
+## [Mofiqul/dracula.nvim](https://github.com/Mofiqul/dracula.nvim)
+
+![Mofiqul/dracula.nvim](https://raw.githubusercontent.com/Mofiqul/dracula.nvim/main/assets/react.png)
