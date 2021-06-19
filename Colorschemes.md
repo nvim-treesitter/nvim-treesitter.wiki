@@ -330,3 +330,7 @@ A Dark Theme based on [Atom One Dark Theme] + 4 color variants
 ## [Mofiqul/dracula.nvim](https://github.com/Mofiqul/dracula.nvim)
 
 ![Mofiqul/dracula.nvim](https://raw.githubusercontent.com/Mofiqul/dracula.nvim/main/assets/react.png)
+
+## [PyGamer0/darc.nvim](https://github.com/PyGamer0/darc.nvim)
+
+![PyGamer0/darc.nvim](https://raw.githubusercontent.com/PyGamer0/darc.nvim/main/misc/pic1.png)
