@@ -124,7 +124,7 @@ Light
 
 ## [novakne/kosmikoa\.nvim](https://github.com/novakne/kosmikoa.nvim)
 
-![kosmikoa\.nvim](https://raw.githubusercontent.com/novakne/kosmikoa.nvim/main/.assets/lua_treesitter.png)
+![kosmikoa\.nvim](https://camo.githubusercontent.com/1b6c628f8da72c7b969a35a36635305b3d8d7d1223f061cb8632a4e7b0a13f36/68747470733a2f2f6769742e73722e68742f7e6e6f76616b616e652f6b6f736d696b6f612e6e76696d2f626c6f622f6d61696e2f2e6173736574732f6c75612e706e67)
 
 ## [tanvirtin/nvim\-monokai](https://github.com/tanvirtin/nvim-monokai)
 
