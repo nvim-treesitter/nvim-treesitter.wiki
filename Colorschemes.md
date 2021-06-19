@@ -337,4 +337,8 @@ A Dark Theme based on [Atom One Dark Theme] + 4 color variants
 
 ## [windwp/wind-colors](https://github.com/windwp/wind-colors)
 
-![windwp/wind-colors](https://github.com/windwp/wind-colors/blob/master/images/preview.png)
+![windwp/wind-colors](https://github.com/windwp/wind-colors/blob/master/images/preview.png)X
+
+## [nekonako/xresources-nvim](https://github.com/nekonako/xresources-nvim)
+
+![nekonako/xresources-nvim](https://github.com/nekonako/xresources-nvim/blob/master/shot.png)
