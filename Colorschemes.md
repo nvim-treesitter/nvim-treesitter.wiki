@@ -342,3 +342,17 @@ A Dark Theme based on [Atom One Dark Theme] + 4 color variants
 ## [nekonako/xresources-nvim](https://github.com/nekonako/xresources-nvim)
 
 ![nekonako/xresources-nvim](https://github.com/nekonako/xresources-nvim/blob/master/shot.png)
+
+## [Yagua/nebulous.nvim](https://github.com/Yagua/nebulous.nvim)
+
+Twilight
+
+![Twilight Yagua/nebulous.nvim](https://github.com/Yagua/nebulous.nvim/blob/main/media/twilight.gif)
+
+Night
+
+![Night Yagua/nebulous.nvim](https://github.com/Yagua/nebulous.nvim/blob/main/media/night.gif)
+
+Midnight
+
+![Midnight Yagua/nebulous.nvim](https://github.com/Yagua/nebulous.nvim/blob/main/media/midnight.gif)
