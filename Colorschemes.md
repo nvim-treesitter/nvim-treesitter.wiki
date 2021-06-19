@@ -334,3 +334,7 @@ A Dark Theme based on [Atom One Dark Theme] + 4 color variants
 ## [PyGamer0/darc.nvim](https://github.com/PyGamer0/darc.nvim)
 
 ![PyGamer0/darc.nvim](https://raw.githubusercontent.com/PyGamer0/darc.nvim/main/misc/pic1.png)
+
+## [windwp/wind-colors](https://github.com/windwp/wind-colors)
+
+![windwp/wind-colors](https://github.com/windwp/wind-colors/blob/master/images/preview.png)
