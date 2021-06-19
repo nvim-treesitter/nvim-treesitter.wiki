@@ -356,3 +356,13 @@ Night
 Midnight
 
 ![Midnight Yagua/nebulous.nvim](https://github.com/Yagua/nebulous.nvim/blob/main/media/midnight.gif)
+
+## [NTBBloodbath/doom-one.nvim](https://github.com/NTBBloodbath/doom-one.nvim)
+
+Dark
+
+![Dark NTBBloodbath/doom-one.nvim](https://github.com/NTBBloodbath/doom-one.nvim/blob/main/assets/doom-one.png)
+
+Light
+
+![Light NTBBloodbath/doom-one.nvim](https://github.com/NTBBloodbath/doom-one.nvim/blob/main/assets/doom-one-light.png)
