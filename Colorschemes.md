@@ -58,13 +58,7 @@ Light
 
 ## [ishan9299/modus-theme-vim](https://github.com/ishan9299/modus-theme-vim)
 
-Dark
-
-![ishan9299/modus-theme-vim Dark](https://github.com/ishan9299/modus-theme-vim/blob/master/screenshots/modus-vivendi.png)
-
-Light
-
-![ishan9299/modus-theme-vim Light](https://github.com/ishan9299/modus-theme-vim/blob/master/screenshots/modus-operandi.png)
+![ishan9299/modus-theme-vim](https://user-images.githubusercontent.com/47824004/117776670-71710d80-b259-11eb-9241-bf9dad56a35c.png)
 
 ## [sainnhe/edge](https://github.com/sainnhe/edge)
 
