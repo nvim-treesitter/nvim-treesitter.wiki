@@ -28,4 +28,4 @@ Code at the left is using tree-sitter, and code at the right is using traditiona
 
 ## Julia
 
-![julia example](https://user-images.githubusercontent.com/59497618/124031709-46af6400-da15-11eb-9784-aa9b9c040c90.png)
+![julia example](https://user-images.githubusercontent.com/59497618/124032421-2fbd4180-da16-11eb-878f-120fec03863f.png)
