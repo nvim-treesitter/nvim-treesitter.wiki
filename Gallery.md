@@ -25,3 +25,7 @@ Code at the left is using tree-sitter, and code at the right is using traditiona
 ## Typescript
 
 ![typescript example](https://user-images.githubusercontent.com/145502/94308159-9da77a80-ff65-11ea-9de8-7be297148a25.png)
+
+## Julia
+
+![julia example](https://user-images.githubusercontent.com/59497618/124031709-46af6400-da15-11eb-9784-aa9b9c040c90.png)
