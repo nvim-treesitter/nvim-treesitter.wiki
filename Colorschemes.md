@@ -366,3 +366,7 @@ Dark
 Light
 
 ![Light NTBBloodbath/doom-one.nvim](https://github.com/NTBBloodbath/doom-one.nvim/blob/main/assets/doom-one-light.png)
+
+## [ful1e5/onedark.nvim](https://github.com/ful1e5/onedark.nvim)
+
+![ful1e5/onedark.nvim](https://imgur.com/tptzxgH.png)
