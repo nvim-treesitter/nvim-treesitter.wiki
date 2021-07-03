@@ -370,3 +370,17 @@ Light
 ## [ful1e5/onedark.nvim](https://github.com/ful1e5/onedark.nvim)
 
 ![ful1e5/onedark.nvim](https://imgur.com/tptzxgH.png)
+
+## [Shatur/neovim-ayu](https://github.com/Shatur/neovim-ayu)
+
+Dark
+
+![Shatur/neovim-ayu Dark](https://github.com/Shatur/neovim-ayu/blob/master/screenshots/dark.png)
+
+Mirage
+
+![Shatur/neovim-ayu Mirage](https://github.com/Shatur/neovim-ayu/blob/master/screenshots/mirage.png)
+
+Light
+
+![Shatur/neovim-ayu Light](https://github.com/Shatur/neovim-ayu/blob/master/screenshots/light.png)
