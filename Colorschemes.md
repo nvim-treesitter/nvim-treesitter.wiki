@@ -384,3 +384,7 @@ Mirage
 Light
 
 ![Shatur/neovim-ayu Light](https://github.com/Shatur/neovim-ayu/blob/master/screenshots/light.png)
+
+## [elianiva/icy.nvim](https://github.com/elianiva/icy.nvim)
+
+![elianiva/icy.nvim](https://github.com/elianiva/icy.nvim/blob/master/asdf.png)
