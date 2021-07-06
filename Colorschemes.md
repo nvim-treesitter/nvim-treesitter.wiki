@@ -388,3 +388,33 @@ Light
 ## [elianiva/icy.nvim](https://github.com/elianiva/icy.nvim)
 
 ![elianiva/icy.nvim](https://github.com/elianiva/icy.nvim/blob/master/asdf.png)
+
+## [adisen99/codeschool.nvim](https://github.com/adisen99/codeschool.nvim)
+
+## Dark
+
+hard contrast
+
+![hard contrast dark mode adisen99/codeschool.nvim](https://github.com/adisen99/codeschool.nvim/blob/master/media/dark_hard.png)
+
+medium contrast
+
+![medium contrast dark mode adisen99/codeschool.nvim](https://github.com/adisen99/codeschool.nvim/blob/master/media/dark_medium.png)
+
+soft contrast
+
+![soft contrast dark mode adisen99/codeschool.nvim](https://github.com/adisen99/codeschool.nvim/blob/master/media/dark_soft.png)
+
+## Light
+
+hard contrast
+
+![hard contrast light mode adisen99/codeschool.nvim](https://github.com/adisen99/codeschool.nvim/blob/master/media/light_hard.png)
+
+medium contrast
+
+![medium contrast light mode adisen99/codeschool.nvim](https://github.com/adisen99/codeschool.nvim/blob/master/media/light_medium.png)
+
+soft contrast
+
+![soft contrast light mode adisen99/codeschool.nvim](https://github.com/adisen99/codeschool.nvim/blob/master/media/light_soft.png)
