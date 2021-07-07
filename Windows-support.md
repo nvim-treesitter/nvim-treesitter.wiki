@@ -42,7 +42,7 @@ Since this is using the well tested compilers that we use on Linux/MacOS it shou
 
 You can get the MSVC toolchain here: [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019)
 
-Ensure that Neovim is launched in a environment where `cl.exe` is available (e.g. Visual Studio developer console).
+Ensure that Neovim is launched in a environment where `cl.exe` is available (e.g. Visual Studio developer console), and `cl.exe` architecture matches the one of Neovim. So, if you've downloaded or compiled Neovim for x64, an x64 version of `cl.exe` should be present on PATH. The easiest way to ensure this is to run Neovim via Visual Studio's "x64 Native Tools Command Prompt" console.
 Then, you should be able to compile parsers e.g. with `:TSInstall c`.
 
 
@@ -67,7 +67,7 @@ The `*.so` files have to be placed into a directory `parser` in your runtime pat
 
 Follow this steps:
 
-1. Install LLVM(for clang support) Instrucions are above.
+1. Install LLVM(for clang support). Instructions are above.
 
 2. Make `clang` the compiler to be used by nvim-treesitter. Put the following line somewhere in you lua config.
 ```lua
