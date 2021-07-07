@@ -16,3 +16,11 @@ Add this to the `packer` `startup` function.
         run = ':TSUpdate'
     }
 ```
+
+## [dein.vim](https://github.com/Shougo/dein.vim)
+
+Add this to your `init.vim`
+
+```vim
+call dein#add('nvim-treesitter/nvim-treesitter', {'hook_post_update': 'TSUpdate'})
+```
