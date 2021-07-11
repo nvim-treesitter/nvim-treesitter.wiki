@@ -59,6 +59,8 @@ The `*.so` files have to be placed into a directory `parser` in your runtime pat
 
 - Some users reported that `refreshenv` was not enough for gcc to compile the files correctly. They needed a reboot.
 
+- A successfully compiled parser has a `.so` suffix -- it can be loaded just fine. In case you are a beginner and confused with these nixy files and that the parser doesn't activate out-of-box, just follow `:help nvim-treesitter` and enable the relevant modules.
+
 - If you get this errors:
 
 1. `uv_dlopen` cant find module
