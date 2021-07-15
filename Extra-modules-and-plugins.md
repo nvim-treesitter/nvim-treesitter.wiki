@@ -13,6 +13,7 @@ show current function context.
 - [p00f/nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow): Rainbow parentheses powered by tree-sitter
 - [theHamsta/nvim-treesitter-pairs](https://github.com/theHamsta/nvim-treesitter-pairs): Define your pairs for `%` with tree-sitter
 - [https://github.com/folke/twilight.nvim](https://github.com/folke/twilight.nvim): dims inactive portions of the code you're editing.
+- [https://github.com/windwp/nvim-ts-autotag](https://github.com/windwp/nvim-ts-autotag): Auto-pair plugin
 
 ## Plugins
 
