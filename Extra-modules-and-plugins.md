@@ -6,7 +6,7 @@
   Highlight definitions, navigation and rename powered by nvim-treesitter.
 - [nvim-treesitter/nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects):
   Textobjects defined by tree-sitter queries.
-- [mfussenegger/nvim-ts-hint-textobject](https://github.com/mfussenegger/nvim-ts-hint-textobject)
+- [mfussenegger/nvim-ts-hint-textobject](https://github.com/mfussenegger/nvim-ts-hint-textobject):
   Textobject selection hint powered by treesitter.
 - [nvim-treesitter/playground](https://github.com/nvim-treesitter/playground):
   View treesitter information directly in Neovim.
