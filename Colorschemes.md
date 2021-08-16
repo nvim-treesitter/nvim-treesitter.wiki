@@ -151,23 +151,23 @@ Light
 
 Deep ocean
 
-![Deep ocean marko-cerovac/material.nvim](https://raw.githubusercontent.com/marko-cerovac/material.nvim/pure-lua/media/deep-ocean.png)
+![deep-ocean](https://user-images.githubusercontent.com/76592799/129165476-6ec7c2bf-c81b-405e-83a2-f75674cf7a7f.png)
 
 Oceanic
 
-![Oceanic marko-cerovac/material.nvim](https://raw.githubusercontent.com/marko-cerovac/material.nvim/pure-lua/media/oceanic.png)
+![oceanic](https://user-images.githubusercontent.com/76592799/129165517-6048f242-b9d1-4d0c-912c-c53b76442e47.png)
 
 Palenight
 
-![Palenight marko-cerovac/material.nvim](https://raw.githubusercontent.com/marko-cerovac/material.nvim/pure-lua/media/palenight.png)
+![palenight](https://user-images.githubusercontent.com/76592799/129165551-b4ee76f1-6d95-4275-831f-6419a1f805eb.png)
 
 Lighter
 
-![Lighter marko-cerovac/material.nvim](https://raw.githubusercontent.com/marko-cerovac/material.nvim/pure-lua/media/lighter.png)
+![lighter](https://user-images.githubusercontent.com/76592799/129165583-9afa3f0a-97f0-4b01-ab96-31b8381baa84.png)
 
 Darker
 
-![Darker marko-cerovac/material.nvim](https://raw.githubusercontent.com/marko-cerovac/material.nvim/pure-lua/media/darker.png)
+![darker](https://user-images.githubusercontent.com/76592799/129165627-d43e4651-9206-427e-a31b-0962593ab550.png)
 
 ## [MordechaiHadad/nvim-papadark](https://github.com/MordechaiHadad/nvim-papadark)
 
