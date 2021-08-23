@@ -25,6 +25,7 @@ Plugins powered by nvim-treesitter:
 - [JoosepAlviste/nvim-ts-context-commentstring](https://github.com/JoosepAlviste/nvim-ts-context-commentstring): Sets the `commentstring` based on tree-sitter queries
 - [mfussenegger/nvim-ts-hint-textobject](https://github.com/mfussenegger/nvim-ts-hint-textobject):
   Textobject selection hint powered by treesitter.
+- [SmiteshP/nvim-gps](https://github.com/SmiteshP/nvim-gps) Statusline component which shows context, using custom queries for each language
 
 Highlight extensions:
 
