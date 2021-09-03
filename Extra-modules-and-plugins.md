@@ -14,6 +14,7 @@ show current function context.
 - [theHamsta/nvim-treesitter-pairs](https://github.com/theHamsta/nvim-treesitter-pairs): Define your pairs for `%` with tree-sitter
 - [https://github.com/folke/twilight.nvim](https://github.com/folke/twilight.nvim): dims inactive portions of the code you're editing.
 - [https://github.com/windwp/nvim-ts-autotag](https://github.com/windwp/nvim-ts-autotag): Auto-pair plugin
+- [https://github.com/milisims/tree-sitter-org](https://github.com/milisims/tree-sitter-org): parser for [orgmode](https://github.com/kristijanhusak/orgmode.nvim) format.
 
 ## Plugins
 
