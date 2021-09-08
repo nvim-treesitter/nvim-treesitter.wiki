@@ -269,6 +269,20 @@ Day
 
 ![Day folke/tokyonight.nvim](https://user-images.githubusercontent.com/292349/115996270-78c6c480-a593-11eb-8ed0-7d1400b058f5.png)
 
+## [EdenEast/nightfox.nvim](https://github.com/edeneast/nightfox.nvim)
+
+Nightfox
+
+![Nightfox edeneast/nightfox.nvim](https://raw.githubusercontent.com/wiki/EdenEast/nightfox.nvim/images/gallery-nightfox-example.png)
+
+Nordfox
+
+![Nordfox edeneast/nightfox.nvim](https://raw.githubusercontent.com/wiki/EdenEast/nightfox.nvim/images/gallery-nordfox-example.png)
+
+Palefox
+
+![Palefox edeneast/nightfox.nvim](https://raw.githubusercontent.com/wiki/EdenEast/nightfox.nvim/images/gallery-palefox-example.png)
+
 ## [1995parham/naz.vim](https://github.com/1995parham/naz.vim)
 
 ![1995parham/naz.vim](https://raw.githubusercontent.com/1995parham/naz.vim/main/screenshots/html.png)
