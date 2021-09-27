@@ -23,7 +23,7 @@ require 'nvim-treesitter.install'.compilers = { "clang", "gcc" }
 Since this is using the well tested compilers that we use on Linux/MacOS it should work fairly easy and without any surprises.
 
 - Install [git](https://git-scm.com/downloads) (not required on newer versions of Windows 10, `tar` is installed and `curl` is bundled with Neovim) 
-- Install [MinGW toolchain](http://www.mingw.org/)
+- Install [MinGW toolchain](https://www.mingw-w64.org/)
     - Via [chocolatey](https://chocolatey.org/install): `choco install mingw` (in admin powershell)
 - Start Neovim in a refreshed environment: `refreshenv`
 - Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp` 
