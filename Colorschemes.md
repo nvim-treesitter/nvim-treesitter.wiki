@@ -433,3 +433,6 @@ medium contrast
 soft contrast
 
 ![soft contrast light mode adisen99/codeschool.nvim](https://github.com/adisen99/codeschool.nvim/blob/master/media/light_soft.png)
+
+## [kuznetsss/meadow-nvim](https://github.com/kuznetsss/meadow-nvim)
+![kuznetsss/meadow-nvim](https://user-images.githubusercontent.com/15742918/135935785-9372a829-e325-47a0-8203-f8aa69fa67c9.png)
