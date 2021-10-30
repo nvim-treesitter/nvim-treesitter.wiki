@@ -10,7 +10,7 @@ A C compiler is required to compile the parsers needed for nvim-treesitter.
 
 nvim-treesitter will check whether the following executables are in `%PATH%` 
 ```lua
-M.compilers = { vim.fn.getenv('CC'), "cc", "gcc", "clang", "cl" }
+M.compilers = { vim.fn.getenv('CC'), "cc", "gcc", "clang", "cl", "zig" }
 ```
 
 You can change the order in which the compiler is chosen. The following will use `clang` for compiliation and `gcc` if `clang` is not executable.
