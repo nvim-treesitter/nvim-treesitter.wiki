@@ -45,6 +45,15 @@ You can get the MSVC toolchain here: [Visual Studio Build Tools](https://visuals
 Ensure that Neovim is launched in a environment where `cl.exe` is available (e.g. Visual Studio developer console), and `cl.exe` architecture matches the one of Neovim. So, if you've downloaded or compiled Neovim for x64, an x64 version of `cl.exe` should be present on PATH. The easiest way to ensure this is to run Neovim via Visual Studio's "x64 Native Tools Command Prompt" console.
 Then, you should be able to compile parsers e.g. with `:TSInstall c`.
 
+## Zig
+
+Since it's a cross platform compiler it should work fairly easy and without any surprises.
+
+- Install [git](https://git-scm.com/downloads) (not required on newer versions of Windows 10, `tar` is installed and `curl` is bundled with Neovim) 
+- Install [Zig](https://ziglang.org/)
+    - Via [scoop](https://scoop.sh/): `scoop install ziglang`
+- Start Neovim
+- Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp` 
 
 ## Pre-compiled parsers
 
