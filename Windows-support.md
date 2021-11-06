@@ -55,6 +55,14 @@ Since it's a cross platform compiler it should work fairly easy and without any 
 - Start Neovim
 - Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp` 
 
+## GCC
+
+- Install [git](https://git-scm.com/downloads) (not required on newer versions of Windows 10, `tar` is installed and `curl` is bundled with Neovim) 
+- Install gcc
+    - Via [scoop](https://scoop.sh/): `scoop install gcc`
+- Start Neovim in a refreshed environment: `refreshenv`
+- Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp` 
+
 ## Pre-compiled parsers
 
 You can download parsers from our CI via [Actions](https://github.com/nvim-treesitter/nvim-treesitter/actions/workflows/test.yml).
