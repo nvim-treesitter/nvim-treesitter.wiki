@@ -61,7 +61,7 @@ Since it's a cross platform compiler it should work fairly easy and without any 
 - Install gcc
     - Via [scoop](https://scoop.sh/): `scoop install gcc`
     - 64 bit mingw/gcc installer: https://techdecodetutorials.com/download/
-- Start Neovim in a refreshed environment: `refreshenv`
+- refresh environment variables : `refreshenv`
 - Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp` 
 
 ## Pre-compiled parsers
