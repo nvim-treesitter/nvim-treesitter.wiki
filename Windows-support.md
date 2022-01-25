@@ -51,7 +51,7 @@ Since it's a cross platform compiler it should work fairly easy and without any 
 
 - Install [git](https://git-scm.com/downloads) (not required on newer versions of Windows 10, `tar` is installed and `curl` is bundled with Neovim) 
 - Install [Zig](https://ziglang.org/)
-    - Via [scoop](https://scoop.sh/): `scoop install ziglang`
+    - Via [scoop](https://scoop.sh/): `scoop install zig`
 - Start Neovim
 - Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp` 
 
