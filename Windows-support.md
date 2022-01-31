@@ -64,7 +64,9 @@ Since it's a cross platform compiler it should work fairly easy and without any 
 - refresh environment variables : `refreshenv`
 - Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp` 
 
-## Pre-compiled parsers
+## Pre-compiled parsers (disabled at the moment -> we want to create a proper binary releases in future)
+
+**Important: this feature is disabled at the moment. We want to create proper binary releases for people to download in future**
 
 You can download parsers from our CI via [Actions](https://github.com/nvim-treesitter/nvim-treesitter/actions/workflows/test.yml).
 There you need to select from which workflow run you want to download artifacts(pre-compiled parsers). After choosing workflow run scroll down to artifacts and download preferred one.
