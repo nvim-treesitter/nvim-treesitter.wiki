@@ -6,7 +6,7 @@ Go is an open source programming language that makes it easy to build simple, re
 
 **Related Plugins**:
 
-- [go.nvvim](https://github.com/ray-x/go.nvim)
+- [go.nvim](https://github.com/ray-x/go.nvim)
 
 ## Org
 
