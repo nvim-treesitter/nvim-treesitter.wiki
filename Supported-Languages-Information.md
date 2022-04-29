@@ -10,15 +10,6 @@ programming language.
 
 - [elixir.nvim](https://github.com/mhanberg/elixir.nvim)
 
-## Latex
-
-LaTeX is a high-quality typesetting system; it includes features designed for
-the production of technical and scientific documentation.
-
-**Related Plugins**:
-
-- [nabla.nvim](https://github.com/jbyuki/nabla.nvim)
-
 ## Org
 
 Org is a highly flexible structured plain text file format, composed of a few
