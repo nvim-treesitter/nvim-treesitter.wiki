@@ -10,8 +10,7 @@ programming language.
 
 - [elixir.nvim](https://github.com/mhanberg/elixir.nvim)
 
-Fennel is a programming language that brings together the speed, simplicity, and
-reach of Lua with the flexibility of a lisp syntax and macro system.
+## Latex 
 
 **Related Plugins**:
 
