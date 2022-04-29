@@ -1,15 +1,5 @@
 This page aims to gather supplementary information on the languages supported by tree-sitter including plugins that extend or use tree-sitter for the language.
 
-## Elixir
-
-Elixir is a functional, concurrent, general-purpose programming language that
-runs on the BEAM virtual machine which is also used to implement the Erlang
-programming language.
-
-**Related Plugins**:
-
-- [elixir.nvim](https://github.com/mhanberg/elixir.nvim)
-
 ## Org
 
 Org is a highly flexible structured plain text file format, composed of a few
