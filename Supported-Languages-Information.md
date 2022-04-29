@@ -10,7 +10,10 @@ programming language.
 
 - [elixir.nvim](https://github.com/mhanberg/elixir.nvim)
 
-## Latex 
+## Latex
+
+LaTeX is a high-quality typesetting system; it includes features designed for
+the production of technical and scientific documentation.
 
 **Related Plugins**:
 
@@ -28,8 +31,8 @@ simple, yet versatile, structures.
 
 ## Yaml
 
-**Related Plugins**:
-
 YAML is a human-readable data-serialization language.
+
+**Related Plugins**:
 
 - [yaml.nvim](https://github.com/cuducos/yaml.nvim)
