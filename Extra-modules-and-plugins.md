@@ -8,9 +8,8 @@
   Textobjects defined by tree-sitter queries.
 - [nvim-treesitter/playground](https://github.com/nvim-treesitter/playground):
   View treesitter information directly in Neovim.
-- [romgrk/nvim-treesitter-context](https://github.com/romgrk/nvim-treesitter-context): Always 
+- [nvim-treesitter/nvim-treesitter-context](https://github.com/nvim-treesitter/nvim-treesitter-context): Always 
 show current function context.
-- [lewis6991/nvim-treesitter-context](https://github.com/lewis6991/nvim-treesitter-context): (Forked from above and actively maintained)
 - [p00f/nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow): Rainbow parentheses powered by tree-sitter
 - [theHamsta/nvim-treesitter-pairs](https://github.com/theHamsta/nvim-treesitter-pairs): Define your pairs for `%` with tree-sitter
 - [https://github.com/folke/twilight.nvim](https://github.com/folke/twilight.nvim): dims inactive portions of the code you're editing.
