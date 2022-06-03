@@ -30,6 +30,7 @@ Plugins powered by nvim-treesitter:
 - [SmiteshP/nvim-gps](https://github.com/SmiteshP/nvim-gps): Statusline component which shows context, using custom queries for each language
 - [andymass/vim-matchup](https://github.com/andymass/vim-matchup/): Provides language-specific `%` style pair and tuple matching, highlighting, and text-objects.
 - [lewis6991/spellsitter.nvim](https://github.com/lewis6991/spellsitter.nvim): Built in spellchecker support.
+- [drybalka/tree-climber.nvim](https://github.com/drybalka/tree-climber.nvim): Easy navigation around the tree.
 
 Highlight extensions:
 
