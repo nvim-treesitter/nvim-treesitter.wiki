@@ -17,6 +17,30 @@ Add this to the `packer` `startup` function.
     }
 ```
 
+Users of packer.nvim have [reported](https://github.com/nvim-treesitter/nvim-treesitter/issues/1469) that when [using treesitter for folds](https://github.com/nvim-treesitter/nvim-treesitter#folding), they sometimes receive an error "No folds found", or that treesitter highlighting does not apply. A [workaround](https://github.com/nvim-treesitter/nvim-treesitter/issues/1469#issuecomment-1141662730) for this is to set the folding options in an autocmd:
+```viml
+function FoldConfig()
+	set foldmethod=expr
+	set foldexpr=nvim_treesitter#foldexpr()
+endfunction
+
+autocmd BufAdd,BufEnter,BufNew,BufNewFile,BufWinEnter * :call FoldConfig()
+```
+Or using lua (nvim >= 0.7.0)
+```lua
+-- vim.opt.foldmethod     = 'expr'
+-- vim.opt.foldexpr       = 'nvim_treesitter#foldexpr()'
+---WORKAROUND
+vim.api.nvim_create_autocmd({'BufEnter','ButAdd','BufNew','BufNewFile','BufWinEnter'}, {
+  group = vim.api.nvim_create_augroup('TS_FOLD_WORKAROUND', {}),
+  callback = function()
+    vim.opt.foldmethod     = 'expr'
+    vim.opt.foldexpr       = 'nvim_treesitter#foldexpr()'
+  end
+})
+---ENDWORKAROUND
+```
+
 ## [dein.vim](https://github.com/Shougo/dein.vim)
 
 Add this to your `init.vim`
