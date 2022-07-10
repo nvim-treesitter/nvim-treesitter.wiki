@@ -22,7 +22,7 @@ Add this to the `packer` `startup` function.
 ```lua
     use {
         'nvim-treesitter/nvim-treesitter',
-        run = function() require("nvim-treesitter.install").update { with_sync = true } end,
+        run = function() require('nvim-treesitter.install').update({ with_sync = true }) end,
     }
 ```
 
