@@ -17,6 +17,15 @@ Add this to the `packer` `startup` function.
     }
 ```
 
+**Note**: `:TSUpdate` will [cause Packer to fail upon the first installation](https://github.com/nvim-treesitter/nvim-treesitter/issues/3135). It will run correctly when updating. To avoid this, call `nvim-treesitter.install.update()` directly:
+
+```lua
+    use {
+        'nvim-treesitter/nvim-treesitter',
+        run = function() require("nvim-treesitter.install").update { with_sync = true } end,
+    }
+```
+
 Users of packer.nvim have [reported](https://github.com/nvim-treesitter/nvim-treesitter/issues/1469) that when [using treesitter for folds](https://github.com/nvim-treesitter/nvim-treesitter#folding), they sometimes receive an error "No folds found", or that treesitter highlighting does not apply. A [workaround](https://github.com/nvim-treesitter/nvim-treesitter/issues/1469#issuecomment-1141662730) for this is to set the folding options in an autocmd:
 ```viml
 function FoldConfig()
