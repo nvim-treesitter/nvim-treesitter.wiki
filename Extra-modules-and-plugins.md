@@ -22,8 +22,7 @@ Plugins powered by nvim-treesitter:
 - [stsewd/sphinx.nvim](https://github.com/stsewd/sphinx.nvim):
   Extends RST queries for Sphinx usage.
 - [theHamsta/nvim-dap-virtual-text](https://github.com/theHamsta/nvim-dap-virtual-text): Displays values of variables at their definition as virtual text during debugging
-- [romgrk/nvim-treesitter-context](https://github.com/romgrk/nvim-treesitter-context): Shows the current function/class as float window at the top of the window
-- [lewis6991/nvim-treesitter-context](https://github.com/lewis6991/nvim-treesitter-context): (Forked from above and actively maintained)
+- [nvim-treesitter/nvim-treesitter-context](https://github.com/nvim-treesitter/nvim-treesitter-context): Shows the current function/class as float window at the top of the window
 - [JoosepAlviste/nvim-ts-context-commentstring](https://github.com/JoosepAlviste/nvim-ts-context-commentstring): Sets the `commentstring` based on tree-sitter queries
 - [mfussenegger/nvim-ts-hint-textobject](https://github.com/mfussenegger/nvim-ts-hint-textobject):
   Textobject selection hint powered by treesitter.
