@@ -24,3 +24,13 @@ The take home message is:
 
 They can be used at the same time complementing each other.
 nvim-treesitter replaces the usage of syntax files from supported languages, while polyglot provides other plugins in addition and syntax files for languages that aren't supported by nvim-treesitter yet.
+
+# Troubleshooting
+
+## Treesitter reports problems finding a library
+
+Treesitter will build the individual languages and some of them link dynamically to other libraries like libstdc++ if those change or move after they are built you will need to get neovim to rebuild them. The way I figured out how to fix it is to run
+```bash
+$ rm -rf ~/.local/share/nvim/site/parser
+```
+The exact location may be different on different installs.
