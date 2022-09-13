@@ -27,7 +27,6 @@ Plugins powered by nvim-treesitter:
 - [mfussenegger/nvim-ts-hint-textobject](https://github.com/mfussenegger/nvim-ts-hint-textobject):
   Textobject selection hint powered by treesitter.
 - [andymass/vim-matchup](https://github.com/andymass/vim-matchup/): Provides language-specific `%` style pair and tuple matching, highlighting, and text-objects.
-- [lewis6991/spellsitter.nvim](https://github.com/lewis6991/spellsitter.nvim): Built in spellchecker support.
 - [drybalka/tree-climber.nvim](https://github.com/drybalka/tree-climber.nvim): Easy navigation around the tree.
 - [ziontee113/syntax-tree-surfer](https://github.com/ziontee113/syntax-tree-surfer): Surf through your document and move elements around using the nvim-treesitter API.
 
