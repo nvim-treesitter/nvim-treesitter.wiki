@@ -6,6 +6,21 @@ A C compiler is required to compile the parsers needed for nvim-treesitter.
 - Report issues when using the plugin with Windows
 - Create a issue if you wish to be able download pre-compiled parsers with `:TSInstall`
 
+## How will the parser be downloaded?
+
+As a default, nvim-treesitter will try to use `git` to download the parser packages.
+However, checking out git repositories is slow and we can't use `--depth=1` because it will only work on named trees and not the locked
+individual commits we're using.
+
+It is recommended to use `curl`+`tar` (which is the default on Linux and MacOS). `curl` is bundled with Neovim and `tar` (BSD tar) is bundled with recent version of Windows. To enable the `curl` option you should:
+
+- [enable creating symbolic links for non-admin users](https://blogs.windows.com/windowsdeveloper/2016/12/02/symlinks-windows-10/) or refrain from using parsers that use symbolic links in their repos (tree-sitter-typescript, tree-sitter-ocaml). Otherwise `tar` will fail on extracting those archives on Windows
+- switch the default install method to `curl`
+  ```lua
+   require 'nvim-treesitter.install'.prefer_git = false
+  ```
+
+
 ## Which C compiler will be used?
 
 nvim-treesitter will check whether the following executables are in `%PATH%` 
