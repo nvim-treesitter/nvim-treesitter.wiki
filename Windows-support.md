@@ -1,6 +1,6 @@
 A C compiler is required to compile the parsers needed for nvim-treesitter.
 
-*Hint: this page was written by a Linux user. So this article needs some extensions and verification by Windows users. Feel free to contact us on [Zulip](https://nvim-treesitter.zulipchat.com)!*
+*Hint: this page was written by a Linux user. So this article needs some extensions and verification by Windows users. Feel free to contact us on [Matrix](https://app.element.io/#/room/#nvim-treesitter:matrix.org)!*
 
 - Please extend this article
 - Report issues when using the plugin with Windows
