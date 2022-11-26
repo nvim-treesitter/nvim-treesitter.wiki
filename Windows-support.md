@@ -14,7 +14,7 @@ individual commits we're using.
 
 It is recommended to use `curl`+`tar` (which is the default on Linux and MacOS). `curl` is bundled with Neovim and `tar` (BSD tar) is bundled with recent version of Windows. To enable the `curl` option you should:
 
-- [enable creating symbolic links for non-admin users](https://blogs.windows.com/windowsdeveloper/2016/12/02/symlinks-windows-10/) (enable "Developer Mode": https://learn.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development) or refrain from using parsers that use symbolic links in their repos (tree-sitter-typescript, tree-sitter-ocaml). Otherwise `tar` will fail on extracting those archives on Windows
+- [enable creating symbolic links for non-admin users](https://blogs.windows.com/windowsdeveloper/2016/12/02/symlinks-windows-10/) (enable "Developer Mode": https://www.ghacks.net/2016/12/04/windows-10-creators-update-symlinks-without-elevation / /https://learn.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development) or refrain from using parsers that use symbolic links in their repos (tree-sitter-typescript, tree-sitter-ocaml). Otherwise `tar` will fail on extracting those archives on Windows
 - switch the default install method to `curl`
   ```lua
    require 'nvim-treesitter.install'.prefer_git = false
