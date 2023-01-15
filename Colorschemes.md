@@ -134,10 +134,11 @@ Light
 
 ![nekonako/xresources\-nvim](https://raw.githubusercontent.com/nekonako/xresources-nvim/master/shot.png)
 
-## [savq/melange](https://github.com/savq/melange)
+## [savq/melange-nvim](https://github.com/savq/melange-nvim)
 
-![savq/melange](https://user-images.githubusercontent.com/30883030/129780717-b97c788b-fbce-4e5a-be2d-f50c63eb7a7b.png)
-![savq/melange](https://user-images.githubusercontent.com/30883030/129780740-48f7c4bd-a53f-4614-9fb8-f21004e76f84.png)
+![savq/melange-nvim dark](https://user-images.githubusercontent.com/30883030/212500086-a6709213-c82a-4eca-8f3f-67fdc5c26f23.png)
+
+![savq/melange-nvim light](https://user-images.githubusercontent.com/30883030/212500082-b67699c7-09dd-42f5-ac7e-ee71ca41c5c6.png)
 
 ## [fenetikm/falcon](https://github.com/fenetikm/falcon)
 
