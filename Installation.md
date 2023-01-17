@@ -64,3 +64,19 @@ Add this to your `init.vim`
 ```vim
 call dein#add('nvim-treesitter/nvim-treesitter', {'hook_post_update': 'TSUpdate'})
 ```
+
+## [lazy.nvim](https://github.com/folke/lazy.nvim)
+
+Add this to your `init.lua`:
+
+```lua
+require("lazy").setup({{"nvim-treesitter/nvim-treesitter", build = ":TSUpdate"}})
+```
+
+Or add this to a file in your specification directory:
+
+```lua
+local M = { "nvim-treesitter/nvim-treesitter", build = ":TSUpdate" }
+
+return { M }
+```
