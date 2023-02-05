@@ -34,3 +34,4 @@ Highlight extensions:
 
 - [theHamsta/nvim-treesitter-commonlisp](https://github.com/theHamsta/nvim-treesitter-commonlisp): 
   Adds highlighting for functions and macros for the `cl` namespace
+- [ryleelyman/latex.nvim](https://github.com/ryleelyman/latex.nvim): Extra-concealings and custom mappings for LaTeX
