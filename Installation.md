@@ -76,7 +76,12 @@ require("lazy").setup({{"nvim-treesitter/nvim-treesitter", build = ":TSUpdate"}}
 Or add this to a file in your specification directory:
 
 ```lua
-local M = { "nvim-treesitter/nvim-treesitter", build = ":TSUpdate" }
+local M = {
+    "nvim-treesitter/nvim-treesitter",
+    build = function()
+        require("nvim-treesitter.install").update({ with_sync = true })
+    end,
+}
 
 return { M }
 ```
