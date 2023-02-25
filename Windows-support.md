@@ -60,7 +60,20 @@ You can get the MSVC toolchain here: [Visual Studio Build Tools](https://visuals
 Ensure that Neovim is launched in a environment where `cl.exe` is available (e.g. Visual Studio developer console), and `cl.exe` architecture matches the one of Neovim. So, if you've downloaded or compiled Neovim for x64, an x64 version of `cl.exe` should be present on PATH. The easiest way to ensure this is to run Neovim via Visual Studio's "x64 Native Tools Command Prompt" console.
 Then, you should be able to compile parsers e.g. with `:TSInstall c`.
 
-Another way to get the C compiler into your PATH, is by opening the `<arquitecture> Native Tools Command Prompt for VS 20xx`, then making the PATH, INCLUDE and LIB environment variables respectively permanent by `setx`-ing them (`setx PATH=%PATH%` and the same for the rest). This way, you'll be able to use the cl compiler and the rest of msbuild tools from other terminals.
+If you want to use the cl compiler from within a different terminal such as Powershell Core, you can do the following:
+1. Open the appropiate Visual Studio command prompt for your arquitecture. i.e.: `x64 Native Tools Command Prompt`
+2. Use the `setx` command and reapply the `PATH`, `INCLUDE` and `LIB` environment variables, like so:
+```batch
+rem You may use the /M flag if you want them as system variables.
+setx PATH %PATH%
+setx INCLUDE %INCLUDE%
+setx LIB %LIB%
+```
+This should add the variables permanently to Windows's registry (aka the Environment Variables settings).
+
+> **Warning**
+> Beware that you have to re-open any terminals for environment variables to be refreshed in them.
+3. Now you can use `cl` and various other tools such as msbuild in a terminal of your liking.
 
 ## Zig
 
