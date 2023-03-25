@@ -62,18 +62,13 @@ Then, you should be able to compile parsers e.g. with `:TSInstall c`.
 
 If you want to use the cl compiler from within a different terminal such as Powershell Core, you can do the following:
 1. Open the appropiate Visual Studio command prompt for your arquitecture. i.e.: `x64 Native Tools Command Prompt`
-2. Use the `setx` command and reapply the `PATH`, `INCLUDE` and `LIB` environment variables, like so:
+2. Use the `echo` command to export the variables into a temporary file:
 ```batch
-rem You may use the /M flag if you want them as system variables.
-setx PATH %PATH%
-setx INCLUDE %INCLUDE%
-setx LIB %LIB%
+echo PATH=%PATH% >> temp-env.txt
+echo INCLUDE=%INCLUDE% >> temp-env.txt
+echo LIB=%LIB% >> temp-env.txt
 ```
-This should add the variables permanently to Windows's registry (aka the Environment Variables settings).
-
-> **Warning**
-> Beware that you have to re-open any terminals for environment variables to be refreshed in them.
-3. Now you can use `cl` and various other tools such as msbuild in a terminal of your liking.
+3. Then go to your Windows environment variables settings and set the variables accordingly
 
 ## Zig
 
