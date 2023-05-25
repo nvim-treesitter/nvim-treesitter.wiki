@@ -45,6 +45,8 @@ Since this is using the well tested compilers that we use on Linux/MacOS it shou
 
 ## LLVM (Clang)
 
+**NOTE: The version of `clang` provided by Visual Studio has been known to cause problems building parsers. It is best to install `llvm` standalone through a package manager like mentioned below.**
+
 - Install [git](https://git-scm.com/downloads) (not required on newer versions of Windows 10, `tar` is installed and `curl` is bundled with Neovim)
 - Install LLVM
      - Via [chocolatey](https://chocolatey.org/install): `choco install llvm` (in admin powershell)
