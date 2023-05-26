@@ -45,7 +45,7 @@ Since this is using the well tested compilers that we use on Linux/MacOS it shou
 
 ## LLVM (Clang)
 
-**NOTE: The version of `clang` provided by Visual Studio has been known to cause problems building parsers. It is best to install `llvm` standalone through a package manager like mentioned below.**
+### Through a package manager
 
 - Install [git](https://git-scm.com/downloads) (not required on newer versions of Windows 10, `tar` is installed and `curl` is bundled with Neovim)
 - Install LLVM
@@ -54,6 +54,11 @@ Since this is using the well tested compilers that we use on Linux/MacOS it shou
 - Start Neovim in a refreshed environment: `refreshenv`
 - Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp`
 
+### Through Visual Studio
+
+Follow the instructions at [the Microsoft LLVM Support docs](https://learn.microsoft.com/en-us/cpp/build/clang-support-msbuild?view=msvc-170#install-1) to install Clang through the Visual Studio Installer
+
+This installs `x86` and `x64` versions of `clang`. Ensure the version in your `Path` is for the same architecture as Neovim, i.e. if you installed `x64` Neovim, ensure the `x64` version of `clang` (the path will be `C:\BuildTools\VC\Tools\Llvm\x64\bin` or something similar) is in your `Path`.
 
 ## MSVC
 
