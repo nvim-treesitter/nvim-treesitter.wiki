@@ -24,7 +24,7 @@ _If you need a place to upload images, you can do it in [#494](https://github.co
 
 ## [rockerBOO/boo-colorscheme-nvim](https://github.com/rockerBOO/boo-colorscheme-nvim)
 
-![rockerBOO/boo-colorscheme-nvim](https://user-images.githubusercontent.com/15027/98894239-5bcd8780-2472-11eb-9ca4-a2c3142a848a.png)
+![rockerBOO/boo-colorscheme-nvim](https://user-images.githubusercontent.com/15027/178179115-3e238800-8c53-4160-962f-90b9d1ad3747.png)
 
 ## [jim-at-jibba/ariake-vim-colors](https://github.com/jim-at-jibba/ariake-vim-colors)
 
