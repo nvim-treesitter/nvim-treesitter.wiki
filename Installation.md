@@ -76,8 +76,7 @@ require("lazy").setup({{"nvim-treesitter/nvim-treesitter", build = ":TSUpdate"}}
 If your want to pass options to the plugin, please use the config function:
 
 ```lua
-  --nvim-treesitter for syntax highlighting
-  {
+require("lazy").setup({{
     "nvim-treesitter/nvim-treesitter",
     build = ":TSUpdate",
     config = function () 
@@ -90,7 +89,7 @@ If your want to pass options to the plugin, please use the config function:
           indent = { enable = true },  
         })
     end
-  },
+ }})
 ```
 
 
