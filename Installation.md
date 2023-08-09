@@ -73,7 +73,7 @@ Add this to your `init.lua`:
 require("lazy").setup({{"nvim-treesitter/nvim-treesitter", build = ":TSUpdate"}})
 ```
 
-If your want to pass options to the plugin, please use the config function:
+If you want to pass options to the plugin, please use the config function:
 
 ```lua
 require("lazy").setup({{
