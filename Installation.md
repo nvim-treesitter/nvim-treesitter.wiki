@@ -99,7 +99,7 @@ Or add this to a file in your specification directory:
 local M = {
     "nvim-treesitter/nvim-treesitter",
     build = function()
-        require("nvim-treesitter.install").update({ with_sync = true })
+        require("nvim-treesitter.install").update({ with_sync = true })()
     end,
 }
 
