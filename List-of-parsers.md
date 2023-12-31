@@ -22,7 +22,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [ ] [beancount](https://github.com/yagebu/tree-sitter-beancount)
 - [ ] [beancount](https://github.com/zwpaper/tree-sitter-beancount)
 - [ ] [biber](https://github.com/Aerijo/tree-sitter-biber)
-- [ ] [bibtex](https://github.com/latex-lsp/tree-sitter-bibtex)
+- [X] [bibtex](https://github.com/latex-lsp/tree-sitter-bibtex)
 - [X] [bicep](https://github.com/amaanq/tree-sitter-bicep)
 - [ ] [bigquery](https://github.com/takegue/tree-sitter-sql-bigquery)
 - [ ] [bison](https://gitlab.com/btuin2/tree-sitter-bison)
