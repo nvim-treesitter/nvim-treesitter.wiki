@@ -320,6 +320,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [ ] [souffle](https://github.com/julienhenry/tree-sitter-souffle)
 - [ ] [souffle](https://github.com/langston-barrett/tree-sitter-souffle)
 - [ ] [sourcepawn](https://github.com/nilshelmig/tree-sitter-sourcepawn)
+- [ ] [sourcepawn](https://github.com/Sarrus1/tree-sitter-sourcepawn)
 - [X] [sparql](https://github.com/BonaBeavis/tree-sitter-sparql)
 - [X] [sql](https://github.com/DerekStride/tree-sitter-sql)
 - [ ] [sql](https://github.com/m-novikov/tree-sitter-sql)
