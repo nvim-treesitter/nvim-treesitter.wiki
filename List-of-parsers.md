@@ -67,7 +67,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [ ] [dhall](https://github.com/jmitchell/tree-sitter-dhall)
 - [X] [diff](https://github.com/the-mikedavis/tree-sitter-diff)
 - [ ] [diff](https://github.com/vigoux/tree-sitter-diff)
-- [ ] [disassembly](https://github.com/ColinKennedy/tree-sitter-disassembly)
+- [X] [disassembly](https://github.com/ColinKennedy/tree-sitter-disassembly)
 - [X] [dockerfile](https://github.com/camdencheek/tree-sitter-dockerfile)
 - [X] [dot](https://github.com/rydesun/tree-sitter-dot)
 - [X] [doxygen](https://github.com/amaanq/tree-sitter-doxygen)
