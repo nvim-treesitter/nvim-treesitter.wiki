@@ -128,6 +128,8 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [gpg](https://github.com/ObserverOfTime/tree-sitter-gpg-config)
 - [X] [graphql](https://github.com/bkegley/tree-sitter-graphql)
 - [ ] [graphql](https://github.com/dralletje/tree-sitter-graphql)
+- [X] [groovy](https://github.com/Decodetalkers/tree-sitter-groovy)
+- [ ] [groovy](https://github.com/murtaza64/tree-sitter-groovy)
 - [X] [gstlaunch](https://github.com/theHamsta/tree-sitter-gstlaunch)
 - [X] [hack](https://github.com/slackhq/tree-sitter-hack)
 - [ ] [harbour](https://github.com/APerricone/tree-sitter-harbour)
