@@ -254,6 +254,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [php_only](https://github.com/tree-sitter/tree-sitter-php)
 - [X] [phpdoc](https://github.com/claytonrcarter/tree-sitter-phpdoc)
 - [X] [pioasm](https://github.com/leo60228/tree-sitter-pioasm)
+- [ ] [pkl](https://github.com/apple/tree-sitter-pkl)
 - [ ] [plantuml](https://github.com/lyndsysimon/tree-sitter-plantuml)
 - [ ] [plantuml](https://github.com/ahlinc/tree-sitter-plantuml)
 - [ ] [plantuml](https://github.com/Decodetalkers/tree_sitter_plantuml)
