@@ -293,6 +293,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [rbs](https://github.com/joker1007/tree-sitter-rbs)
 - [ ] [re2c](https://github.com/alemuller/tree-sitter-re2c)
 - [X] [re2c](https://github.com/amaanq/tree-sitter-re2c)
+- [ ] [readline](https://github.com/ribru17/tree-sitter-readline) 
 - [ ] [reasonml](https://github.com/IwanKaramazow/tree-sitter-reason)
 - [ ] [rec](https://github.com/amaanq/tree-sitter-rec)
 - [X] [regex](https://github.com/tree-sitter/tree-sitter-regex)
