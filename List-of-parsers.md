@@ -276,7 +276,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [proto](https://github.com/treywood/tree-sitter-proto)
 - [ ] [protobuf](https://github.com/nnnewb/tree-sitter-protobuf)
 - [X] [prql](https://github.com/PRQL/tree-sitter-prql)
-- [X] [psv](https://github.com/amaanq/tree-sitter-csv)
+- [X] [psv](https://github.com/tree-sitter-grammars/tree-sitter-csv)
 - [X] [pug](https://github.com/zealot128/tree-sitter-pug)
 - [X] [puppet](https://github.com/tree-sitter-grammars/tree-sitter-puppet)
 - [X] [purescript](https://github.com/postsolar/tree-sitter-purescript)
