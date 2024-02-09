@@ -354,7 +354,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [t32](https://codeberg.org/xasc/tree-sitter-t32)
 - [X] [tablegen](https://github.com/amaanq/tree-sitter-tablegen)
 - [ ] [tablegen](https://github.com/Flakebi/tree-sitter-tablegen)
-- [ ] [tcl](https://github.com/tree-sitter-grammars/tree-sitter-tcl)
+- [X] [tcl](https://github.com/tree-sitter-grammars/tree-sitter-tcl)
 - [X] [teal](https://github.com/euclidianAce/tree-sitter-teal)
 - [X] [templ](https://github.com/vrischmann/tree-sitter-templ)
 - [ ] [template](https://github.com/tree-sitter/tree-sitter-embedded-template)
