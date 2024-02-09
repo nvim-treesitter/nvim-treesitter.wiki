@@ -11,7 +11,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [ ] [apex](https://github.com/aheber/tree-sitter-sfapex)
 - [X] [arduino](https://github.com/ObserverOfTime/tree-sitter-arduino)
 - [ ] [asciidoc](https://github.com/cathaysia/tree-sitter-asciidoc)
-- [ ] [asm](https://github.com/rush-rs/tree-sitter-asm)
+- [X] [asm](https://github.com/rush-rs/tree-sitter-asm)
 - [X] [astro](https://github.com/virchau13/tree-sitter-astro)
 - [X] [authzed](https://github.com/mleonidas/tree-sitter-authzed)
 - [X] [awk](https://github.com/Beaglefoot/tree-sitter-awk)
