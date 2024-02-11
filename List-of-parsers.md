@@ -386,7 +386,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [ ] [uxntal](https://github.com/Jummit/tree-sitter-uxntal)
 - [X] [uxntal](https://github.com/tree-sitter-grammars/tree-sitter-uxntal)
 - [ ] [v](https://github.com/nedpals/tree-sitter-v)
-- [X] [v](https://github.com/v-analyzer/v-analyzer)
+- [X] [v](https://github.com/vlang/v-analyzer)
 - [X] [vala](https://github.com/vala-lang/tree-sitter-vala)
 - [ ] [vcd](https://github.com/wavedrom/tree-sitter-vcd)
 - [X] [verilog](https://github.com/tree-sitter/tree-sitter-verilog)
