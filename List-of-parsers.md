@@ -231,6 +231,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [nix](https://github.com/cstrahan/tree-sitter-nix)
 - [X] [nqc](https://github.com/tree-sitter-grammars/tree-sitter-nqc)
 - [ ] [noir](https://github.com/hhamud/tree-sitter-noir)
+- [ ] [nois](https://github.com/nois-lang/tree-sitter-nois)
 - [ ] [norg2](https://github.com/nvim-neorg/tree-sitter-norg2)
 - [ ] [norg](https://github.com/nvim-neorg/tree-sitter-norg)
 - [ ] [nu](https://github.com/fdncred/tree-sitter-nu)
