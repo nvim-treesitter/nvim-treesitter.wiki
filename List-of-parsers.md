@@ -416,6 +416,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [ ] [xquery](https://github.com/grantmacken/tree-sitter-xquery)
 - [X] [yaml](https://github.com/ikatyang/tree-sitter-yaml)
 - [ ] [yaml](https://github.com/tree-sitter-grammars/tree-sitter-yaml)
+- [ ] [yaml](https://github.com/fluidattacks/tree-sitter-yaml)
 - [X] [yang](https://github.com/Hubro/tree-sitter-yang)
 - [X] [yuck](https://github.com/Philipp-M/tree-sitter-yuck)
 - [X] [zathurarc](https://github.com/Freed-Wu/tree-sitter-zathurarc)
