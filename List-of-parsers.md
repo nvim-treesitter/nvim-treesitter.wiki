@@ -323,6 +323,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [ ] [smali](https://github.com/tree-sitter-grammars/tree-sitter-smali)
 - [X] [smali](https://git.sr.ht/~yotam/tree-sitter-smali)
 - [ ] [smalltalk](https://github.com/tom95/tree-sitter-smalltalk)
+- [ ] [smarty](https://github.com/Kibadda/tree-sitter-smarty)
 - [X] [smithy](https://github.com/indoorvivants/tree-sitter-smithy)
 - [ ] [sml](https://github.com/MatthewFluet/tree-sitter-sml)
 - [ ] [sml](https://github.com/stonebuddha/tree-sitter-sml)
