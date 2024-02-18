@@ -92,6 +92,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [facility](https://github.com/FacilityApi/tree-sitter-facility)
 - [X] [faust](https://github.com/khiner/tree-sitter-faust)
 - [X] [fennel](https://github.com/TravonteD/tree-sitter-fennel)
+- [ ] [fennel](https://github.com/alexmozaidze/tree-sitter-fennel)
 - [ ] [fennel](https://github.com/sogaiu/tree-sitter-fennel)
 - [ ] [filter](https://github.com/ObserverOfTime/tree-sitter-poe-filter)
 - [X] [firrtl](https://github.com/tree-sitter-grammars/tree-sitter-firrtl)
