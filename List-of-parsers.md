@@ -379,7 +379,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [ ] [twitchchat](https://github.com/rockerBOO/tree-sitter-twitchchat)
 - [X] [typescript](https://github.com/tree-sitter/tree-sitter-typescript)
 - [X] [typoscript](https://github.com/Teddytrombone/tree-sitter-typoscript)
-- [ ] [typst](https://github.com/uben0/tree-sitter-typst)
+- [X] [typst](https://github.com/uben0/tree-sitter-typst)
 - [ ] [typst](https://github.com/SeniorMars/tree-sitter-typst)
 - [ ] [typst](https://github.com/frozolotl/tree-sitter-typst)
 - [X] [udev](https://github.com/ObserverOfTime/tree-sitter-udev)
