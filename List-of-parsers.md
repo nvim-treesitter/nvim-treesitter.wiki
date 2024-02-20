@@ -107,6 +107,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [func](https://github.com/tree-sitter-grammars/tree-sitter-func)
 - [X] [fusion](https://gitlab.com/jirgn/tree-sitter-fusion.git)
 - [X] [gdscript](https://github.com/PrestonKnopp/tree-sitter-gdscript)
+- [ ] [gdshader](https://github.com/GodOfAvacyn/tree-sitter-gdshader)
 - [ ] [gemtext](https://github.com/pebbe/tree-sitter-gemtext)
 - [ ] [gemtext](https://git.sr.ht/~sfr/tree-sitter-gemini)
 - [ ] [git_commit](https://github.com/the-mikedavis/tree-sitter-git-commit)
