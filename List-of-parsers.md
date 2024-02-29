@@ -245,6 +245,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [odin](https://github.com/tree-sitter-grammars/tree-sitter-odin)
 - [ ] [odin](https://github.com/MineBill/tree-sitter-odin)
 - [ ] [odin](https://github.com/lucypero/tree-sitter-odin)
+- [ ] [ohm](https://github.com/novusnota/tree-sitter-ohm)
 - [ ] [openscad](https://github.com/bollian/tree-sitter-openscad)
 - [X] [org](https://github.com/milisims/tree-sitter-org)
 - [ ] [p4](https://github.com/ace-design/tree-sitter-p4)
