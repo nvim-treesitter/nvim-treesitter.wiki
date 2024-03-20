@@ -155,6 +155,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [http](https://github.com/rest-nvim/tree-sitter-http)
 - [X] [hurl](https://github.com/pfeiferj/tree-sitter-hurl)
 - [X] [hyprlang](https://github.com/luckasRanarison/tree-sitter-hyprlang)
+- [ ] [imbhlasm](https://github.com/janus-llm/tree-sitter-ibmhlasm)
 - [ ] [idris2](https://github.com/gwerbin/tree-sitter-idris2)
 - [ ] [iex](https://github.com/elixir-lang/tree-sitter-iex)
 - [X] [ini](https://github.com/justinmk/tree-sitter-ini)
