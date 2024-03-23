@@ -97,17 +97,6 @@ Since it's a cross platform compiler it should work fairly easy and without any 
 - refresh environment variables : `refreshenv`
 - Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp` 
 
-## Pre-compiled parsers (disabled at the moment -> we want to create a proper binary releases in future)
-
-**Important: this feature is disabled at the moment. We want to create proper binary releases for people to download in future**
-
-You can download parsers from our CI via [Actions](https://github.com/nvim-treesitter/nvim-treesitter/actions/workflows/test.yml).
-There you need to select from which workflow run you want to download artifacts(pre-compiled parsers). After choosing workflow run scroll down to artifacts and download preferred one.
-
-**Warning: `parsers-windows-latest-gcc-x86_64` are built via frozen Mingw 8.1.0 version on CI. This compiler seems to add dependencies on `libstdc++-6.dll` and `libgcc_s_seh-1.dll` for parsers with C++ scanners. These dependencies may cause inability to load particular parser.**
-
-The `*.so` files have to be placed into a directory `parser` in your runtime path (e.g. the `parser` directory of `nvim-treesitter`).
-
 ## Troubleshooting
 
 - Some users reported that `refreshenv` was not enough for gcc to compile the files correctly. They needed a reboot.
