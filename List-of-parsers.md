@@ -311,7 +311,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [ ] [rescript](https://github.com/nkrkv/tree-sitter-rescript)
 - [X] [rnoweb](https://github.com/bamonroe/tree-sitter-rnoweb)
 - [X] [robot](https://github.com/Hubro/tree-sitter-robot)
-- [ ] [roc](https://github.com/faldor20/tree-sitter-roc)
+- [X] [roc](https://github.com/faldor20/tree-sitter-roc)
 - [X] [ron](https://github.com/tree-sitter-grammars/tree-sitter-ron)
 - [X] [rst](https://github.com/stsewd/tree-sitter-rst)
 - [ ] [rsx](https://github.com/tjdevries/tree-sitter-rsx)
