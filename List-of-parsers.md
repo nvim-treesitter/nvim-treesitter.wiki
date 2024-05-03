@@ -164,6 +164,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [ ] [idris2](https://github.com/gwerbin/tree-sitter-idris2)
 - [ ] [iex](https://github.com/elixir-lang/tree-sitter-iex)
 - [X] [ini](https://github.com/justinmk/tree-sitter-ini)
+- [X] [inko](https://github.com/inko-lang/tree-sitter-inko)
 - [X] [ispc](https://github.com/fab4100/tree-sitter-ispc)
 - [ ] [jakt](https://github.com/demizer/tree-sitter-jakt)
 - [ ] [janet](https://github.com/GrayJack/tree-sitter-janet)
