@@ -186,6 +186,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [ ] [kcl](https://github.com/kcl-lang/tree-sitter-kcl)
 - [X] [kdl](https://github.com/tree-sitter-grammars/tree-sitter-kdl)
 - [ ] [kdl](https://github.com/spaarmann/tree-sitter-kdl)
+- [ ] [koka](https://github.com/mtoohey31/tree-sitter-koka)
 - [X] [kotlin](https://github.com/fwcd/tree-sitter-kotlin)
 - [X] [kusto](https://github.com/Willem-J-an/tree-sitter-kusto)
 - [X] [lalrpop](https://github.com/traxys/tree-sitter-lalrpop)
