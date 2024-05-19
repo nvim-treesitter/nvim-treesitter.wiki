@@ -112,7 +112,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [gdscript](https://github.com/PrestonKnopp/tree-sitter-gdscript)
 - [ ] [gdshader](https://github.com/GodOfAvacyn/tree-sitter-gdshader)
 - [ ] [gemtext](https://github.com/pebbe/tree-sitter-gemtext)
-- [ ] [gemtext](https://git.sr.ht/~sfr/tree-sitter-gemini)
+- [ ] [gemtext](https://git.sr.ht/~nbsp/tree-sitter-gemini)
 - [ ] [git_commit](https://github.com/the-mikedavis/tree-sitter-git-commit)
 - [X] [git_config](https://github.com/the-mikedavis/tree-sitter-git-config)
 - [X] [git_rebase](https://github.com/the-mikedavis/tree-sitter-git-rebase)
