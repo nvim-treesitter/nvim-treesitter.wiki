@@ -28,6 +28,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [bitbake](https://github.com/tree-sitter-grammars/tree-sitter-bitbake)
 - [ ] [blade](https://github.com/EmranMR/tree-sitter-blade)
 - [X] [blueprint](https://gitlab.com/gabmus/tree-sitter-blueprint.git)
+- [X] [bp](https://github.com/ambroisie/tree-sitter-bp)
 - [ ] [c3](https://github.com/zweimach/tree-sitter-c3) (archived)
 - [ ] [c3](https://github.com/cbuttner/tree-sitter-c3)
 - [X] [c](https://github.com/tree-sitter/tree-sitter-c)
