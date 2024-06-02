@@ -61,22 +61,53 @@ Follow the instructions at [the Microsoft LLVM Support docs](https://learn.micro
 
 This installs `x86` and `x64` versions of `clang`. Ensure the version in your `Path` is for the same architecture as Neovim, i.e. if you installed `x64` Neovim, ensure the `x64` version of `clang` (the path will be `C:\BuildTools\VC\Tools\Llvm\x64\bin` or something similar) is in your `Path`.
 
-## MSVC
+##MSVC
 
-You can get the MSVC toolchain here: [Visual Studio Build Tools](https://visualstudio.microsoft.com/en/downloads/#build-tools-for-visual-studio-2022)
+The MSVC Toolchain can be obtained either by already having Visual Studio installed or by installing the Visual Studio Build Tools.
 
-Ensure that Neovim is launched in a environment where `cl.exe` is available (e.g. Visual Studio developer console), and `cl.exe` architecture matches the one of Neovim. So, if you've downloaded or compiled Neovim for x64, an x64 version of `cl.exe` should be present on PATH. The easiest way to ensure this is to run Neovim via Visual Studio's "x64 Native Tools Command Prompt" console.
-Then, you should be able to compile parsers e.g. with `:TSInstall c`.
+Ensure that Neovim is launched in an environment where `cl.exe` - the MSVC C/C++ compiler - is available (e.g. Developer PowerShell/Command Prompt for VS 2022), and that the architecture of `cl.exe` matches the one of Neovim (i.e. if you're using the x64 version of Neovim, you should use the x64 version of cl). From within one of the aforementioned Developer Shells, `cl.exe` should be in `PATH` and you can use `:TSInstall c` from within Neovim.
 
-If you want to use the cl compiler from within a different terminal such as Powershell Core, you can do the following:
-1. Open the appropiate Visual Studio command prompt for your arquitecture. i.e.: `x64 Native Tools Command Prompt`
-2. Use the `echo` command to export the variables into a temporary file:
-```batch
-echo PATH=%PATH% >> temp-env.txt
-echo INCLUDE=%INCLUDE% >> temp-env.txt
-echo LIB=%LIB% >> temp-env.txt
+If you wish to use cl from a different shell than the previously mentioned ones (i.e. PowerShell Core or Windows PowerShell), the easiest method is to modify your session's environment variables. You'll need to copy the values of these variables into a scratch file, then paste their values into session variables you can use.
+
+##Obtaining the Environment Variable Values
+
+From the Developer Shells, you'll need the values for three environment variables: `PATH`, `INCLUDE`, and `LIB`. These have different values from your global environment variables in the Developer Shells.
+
+###From Developer PowerShell Command Prompt for VS 2022
+
+In this shell, you can obtain the values of the environment variables in a few ways, but the easiest is to use `Write-Host`. This line will print all three at once, each called out and separated by a newline:
+
 ```
-3. Then go to your Windows environment variables settings and set the variables accordingly
+Write-Host "PATH: $($env:PATH)`n`nINCLUDE: $($env:INCLUDE)`n`nLIB: $($env:LIB)"
+```
+
+###From Developer Command Prompt for VS 2022
+
+The following line will print all three environment variables at once in a similar format to the PowerShell variant:
+
+```
+echo PATH: %PATH% && echo. && echo INCLUDE: %INCLUDE% && echo. && echo LIB: %LIB%
+```
+
+##Update Using sysdm.cpl
+
+Press the Win + R key to open the Run dialog and enter sysdm.cpl. Press Enter or click OK. In the System Properties dialog, select the Advanced tab, then click the Environment Variables... button in the bottom-right. In the Environment Variables dialog, there are two sections. The top section are variables for the current user and the bottom section are for system-wide environment variables. Modify only the variables for the current user. Append the values you previously obtained for `PATH` to your existing one, and add new ones for `INCLUDE` and `LIB`, pasting those values in respectively. Once finished, click the OK button in the Environment Variables dialog to commit the changes. You'll need to close and re-open any existing shells.
+
+##Update Using PowerShell
+
+If you'd like to do something a bit more spiffy and Linux-like, you can leverage PowerShell User Session Scripts to temporarily modify the Environment Variable PSDrive.
+
+The User Session Script is always named `Microsoft.PowerShell_profile.ps1`, but it's located in different directories depending on which version of PowerShell you're using. If you're using Windows PowerShell (5.x and lower), the file is located in `~\Documents\WindowsPowerShell\`. If you're using PowerShell Core (6.x and greater), the file is located in `~\Documents\PowerShell\`. Regardless, the code to pull this off is the same for each.
+
+Assuming you have the values for the variables from the Developer Shells, you can place the following lines in the User Session Scripts:
+
+```
+$Env:PATH += "Values\From\Developer\Shell"
+$Env:INCLUDE = "Values\From\Developer\Shell"
+$Env:LIB = "Vales\From\Developer\Shell"
+```
+
+The next time you run a PowerShell session, these variables will be modified only within the `env:` PSDrive for the lifespan of that session.
 
 ## Zig
 
