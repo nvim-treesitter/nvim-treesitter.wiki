@@ -61,7 +61,7 @@ Follow the instructions at [the Microsoft LLVM Support docs](https://learn.micro
 
 This installs `x86` and `x64` versions of `clang`. Ensure the version in your `Path` is for the same architecture as Neovim, i.e. if you installed `x64` Neovim, ensure the `x64` version of `clang` (the path will be `C:\BuildTools\VC\Tools\Llvm\x64\bin` or something similar) is in your `Path`.
 
-##MSVC
+## MSVC
 
 The MSVC Toolchain can be obtained either by already having Visual Studio installed or by installing the Visual Studio Build Tools.
 
@@ -69,11 +69,11 @@ Ensure that Neovim is launched in an environment where `cl.exe` - the MSVC C/C++
 
 If you wish to use cl from a different shell than the previously mentioned ones (i.e. PowerShell Core or Windows PowerShell), the easiest method is to modify your session's environment variables. You'll need to copy the values of these variables into a scratch file, then paste their values into session variables you can use.
 
-##Obtaining the Environment Variable Values
+### Obtaining the Environment Variable Values
 
 From the Developer Shells, you'll need the values for three environment variables: `PATH`, `INCLUDE`, and `LIB`. These have different values from your global environment variables in the Developer Shells.
 
-###From Developer PowerShell Command Prompt for VS 2022
+#### From Developer PowerShell Command Prompt for VS 2022
 
 In this shell, you can obtain the values of the environment variables in a few ways, but the easiest is to use `Write-Host`. This line will print all three at once, each called out and separated by a newline:
 
@@ -81,7 +81,7 @@ In this shell, you can obtain the values of the environment variables in a few w
 Write-Host "PATH: $($env:PATH)`n`nINCLUDE: $($env:INCLUDE)`n`nLIB: $($env:LIB)"
 ```
 
-###From Developer Command Prompt for VS 2022
+#### From Developer Command Prompt for VS 2022
 
 The following line will print all three environment variables at once in a similar format to the PowerShell variant:
 
@@ -89,11 +89,11 @@ The following line will print all three environment variables at once in a simil
 echo PATH: %PATH% && echo. && echo INCLUDE: %INCLUDE% && echo. && echo LIB: %LIB%
 ```
 
-##Update Using sysdm.cpl
+### Update Using sysdm.cpl
 
 Press the Win + R key to open the Run dialog and enter sysdm.cpl. Press Enter or click OK. In the System Properties dialog, select the Advanced tab, then click the Environment Variables... button in the bottom-right. In the Environment Variables dialog, there are two sections. The top section are variables for the current user and the bottom section are for system-wide environment variables. Modify only the variables for the current user. Append the values you previously obtained for `PATH` to your existing one, and add new ones for `INCLUDE` and `LIB`, pasting those values in respectively. Once finished, click the OK button in the Environment Variables dialog to commit the changes. You'll need to close and re-open any existing shells.
 
-##Update Using PowerShell
+### Update Using PowerShell
 
 If you'd like to do something a bit more spiffy and Linux-like, you can leverage PowerShell User Session Scripts to temporarily modify the Environment Variable PSDrive.
 
