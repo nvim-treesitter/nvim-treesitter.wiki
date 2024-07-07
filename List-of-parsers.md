@@ -127,6 +127,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [gn](https://github.com/tree-sitter-grammars/tree-sitter-gn)
 - [X] [gnuplot](https://github.com/dpezto/tree-sitter-gnuplot)
 - [X] [go](https://github.com/tree-sitter/tree-sitter-go)
+- [X] [goctl](https://github.com/chaozwn/tree-sitter-goctl)
 - [X] [godot_resource](https://github.com/PrestonKnopp/tree-sitter-godot-resource)
 - [ ] [go-template](https://github.com/ngalaiko/tree-sitter-go-template)
 - [ ] [go-template](https://github.com/dannylongeuay/tree-sitter-go-template)
