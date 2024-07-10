@@ -17,6 +17,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [awk](https://github.com/Beaglefoot/tree-sitter-awk)
 - [X] [bash](https://github.com/tree-sitter/tree-sitter-bash)
 - [X] [bass](https://github.com/vito/tree-sitter-bass)
+- [ ] [bazelrc](https://github.com/zaucy/tree-sitter-bazelrc)
 - [X] [beancount](https://github.com/polarmutex/tree-sitter-beancount)
 - [ ] [beancount](https://github.com/yagebu/tree-sitter-beancount)
 - [ ] [beancount](https://github.com/zwpaper/tree-sitter-beancount)
