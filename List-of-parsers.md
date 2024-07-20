@@ -282,7 +282,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [pod](https://github.com/tree-sitter-perl/tree-sitter-pod)
 - [X] [poe_filter](https://github.com/ObserverOfTime/tree-sitter-poe-filter)
 - [X] [pony](https://github.com/tree-sitter-grammars/tree-sitter-pony)
-- [ ] [powershell](https://github.com/PowerShell/tree-sitter-PowerShell)
+- [ ] [powershell](https://github.com/PowerShell/tree-sitter-PowerShell) (archived)
 - [ ] [powershell](https://github.com/airbus-cert/tree-sitter-powershell)
 - [X] [printf](https://github.com/ObserverOfTime/tree-sitter-printf)
 - [X] [prisma](https://github.com/victorhqc/tree-sitter-prisma)
