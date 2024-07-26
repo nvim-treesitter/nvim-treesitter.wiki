@@ -309,6 +309,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [qmljs](https://github.com/yuja/tree-sitter-qmljs)
 - [ ] [quakec](https://github.com/vkazanov/tree-sitter-quakec)
 - [X] [query](https://github.com/tree-sitter-grammars/tree-sitter-query)
+- [ ] [query](https://github.com/the-mikedavis/tree-sitter-tsq)
 - [X] [r](https://github.com/r-lib/tree-sitter-r)
 - [X] [racket](https://github.com/6cdh/tree-sitter-racket)
 - [X] [rasi](https://github.com/Fymyte/tree-sitter-rasi)
