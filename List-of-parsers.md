@@ -428,6 +428,7 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [X] [vim](https://github.com/neovim/tree-sitter-vim)
 - [X] [vimdoc](https://github.com/neovim/tree-sitter-vimdoc)
 - [ ] [vls](https://github.com/vlang/vls)
+- [ ] [vrl](https://github.com/belltoy/tree-sitter-vrl)
 - [ ] [vue](https://github.com/ikatyang/tree-sitter-vue)
 - [X] [vue](https://github.com/tree-sitter-grammars/tree-sitter-vue)
 - [ ] [wasm](https://github.com/wasm-lsp/tree-sitter-wasm)
