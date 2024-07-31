@@ -1,5 +1,3 @@
-# Testing with `nvim-treesitter`
-
 This document aims to provide some basic information on writing and running the `nvim-treesitter` test suite.
 
 ## Setup
