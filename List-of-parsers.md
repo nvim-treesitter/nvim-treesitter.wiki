@@ -455,4 +455,5 @@ This list contains all known tree-sitter parsers with publicly available repos. 
 - [ ] [zeek](https://github.com/zeek/tree-sitter-zeek)
 - [ ] [zig](https://github.com/GrayJack/tree-sitter-zig)
 - [X] [zig](https://github.com/maxxnino/tree-sitter-zig)
+- [ ] [zig](https://github.com/ziglibs/tree-sitter-zig)
 - [ ] [zsh](https://github.com/tree-sitter-grammars/tree-sitter-zsh)
