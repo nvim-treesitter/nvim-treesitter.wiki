@@ -44,7 +44,7 @@ Since this is using the well tested compilers that we use on Linux/MacOS it shou
 
 - Install [git](https://git-scm.com/downloads) (not required on newer versions of Windows 10, `tar` is installed and `curl` is bundled with Neovim)
 - Install LLVM
-     - Via winget(recommended): winget install llvm (in admin powershell)
+     - Via winget(recommended): `winget install -i LLVM.LLVM` (in admin powershell)
      - Via [chocolatey](https://chocolatey.org/install): `choco install llvm` (in admin powershell)
 - Validate LLVM bin folder on PATH
 - Start Neovim in a refreshed environment: `refreshenv`
