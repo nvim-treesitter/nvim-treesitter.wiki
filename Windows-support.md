@@ -129,21 +129,12 @@ Since it's a cross platform compiler it should work fairly easy and without any 
 
 - A successfully compiled parser has a `.so` suffix -- it can be loaded just fine. In case you are a beginner and confused with these nixy files and that the parser doesn't activate out-of-box, just follow `:help nvim-treesitter` and enable the relevant modules.
 
-- If you get this errors:
+- If you get one of these errors:
 
 1. `uv_dlopen` cant find module
 
 2. `*.so` is not valid WIN32 application
 
-Follow this steps:
+Ensure CL.exe (MSVC) (compiled *.so files) architecture matches Nvim architecture by checking: `nvim --version` or using `dumpbin` on `get-command nvim`, and `cl --version` for x86 or x64 and ensuring you have the right environment (x86 Native Tools Command Prompt for VS 2022 vs x64 Native Tools Command Prompt for VS 2022).
 
-1. Install LLVM(for clang support). Instructions are above.
-
-2. Make `clang` the compiler to be used by nvim-treesitter. Put the following line somewhere in your lua config.
-```lua
-require 'nvim-treesitter.install'.compilers = { "clang" }
-```
-
-3. Reinstall the parsers using `:TSUpdate`
-
-4. Install parsers in Neovim via `:TSInstall c`, `:TSInstall cpp` 
+Then uninstall and reinstall the parser(s).
